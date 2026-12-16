@@ -40,8 +40,10 @@ layout: default
               {% include toc.html sanitize=true html=content h_min=1 h_max=6 class="toc__menu" skip_no_ids=true %}
             </nav>
             <nav class="toc-custom">
-              {% if page.toc_ads %}
+              {% comment %}The wide layout always hides .sidebar__right, so an ad here would never be seen.{% endcomment %}
+              {% if page.toc_ads %}{% unless page.classes contains "wide" %}
                 {% include GoogleAdSenseSidbar.html %}
+              {% endunless %}
               {% endif %}
             </nav>
           </aside>

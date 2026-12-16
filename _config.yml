@@ -305,3 +305,16 @@ defaults:
       toc_ads: true
       toc_sticky: true
       sidebar_main: true
+  # Site ownership verification files are not content; keep them out of the sitemap.
+  - scope:
+      path: "google6d8da6905bd163f5.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "naver1d6dcc856e84e74c33e6e8e009c4eb16.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "naverb478ce0993d7b5fa2f0be288790ac87d.html"
+    values:
+      sitemap: false
