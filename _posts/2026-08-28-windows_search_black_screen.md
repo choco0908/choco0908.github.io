@@ -1,5 +1,5 @@
 ---
-title: "윈도우 검색창 먹통 해결법: 검은 화면·빈 화면에서 SearchHost 재설정까지"
+title: "윈도우11 검색창 검은 화면 해결 5단계 | Win+S 빈 화면, SearchHost 재설정"
 classes: wide
 toc: true
 toc_sticky: true
@@ -18,7 +18,7 @@ tags:
   - WindowsSearch초기화
   - MicrosoftWindowsClientCBS
   - 윈도우문제해결
-description: "Win + S를 눌렀을 때 검색창 테두리만 뜨고 내부가 검거나 비어 있으면, 단순 인덱싱 지연이 아니라 Windows Search의 사용자 구성 또는 시스템 파일 문제일 수 있습니다. 이 글은 가벼운 조치부..."
+description: "Win+S를 눌렀는데 검색창 안이 검거나 비어 있을 때, SearchHost 확인부터 DISM·SFC, 검색 재설정까지 순서대로 따라 하는 해결법입니다."
 last_modified_at: 2026-08-28T09:00:00+09:00
 canonical_url: "https://choco0908.github.io/life/windows_search_black_screen/"
 ---
