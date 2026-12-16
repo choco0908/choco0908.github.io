@@ -1,5 +1,6 @@
 ---
 title: "2026년 12월 파리바게뜨 할인 일정 | KT·땡겨요·T day·해피오더 비교"
+series: "파리바게뜨 할인 혜택"
 classes: wide
 toc: true
 toc_sticky: true

@@ -421,3 +421,29 @@
 
   a { color: #36393e; }
 }
+
+/* Series box: links posts that share the same `series` front matter value. */
+.series-nav {
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid #dedfe2;
+  border-radius: .75rem;
+  background: #f7f8f9;
+  font-size: .9rem;
+
+  &__title {
+    margin: 0 0 .5rem;
+    font-weight: 700;
+
+    span { color: #585b60; font-weight: 400; }
+  }
+
+  ol { margin: 0; padding-left: 1.25rem; }
+  li + li { margin-top: .25rem; }
+  p:last-child { margin-bottom: 0; }
+
+  &--latest {
+    margin: 0 0 1.5rem;
+    border-left: 4px solid #36393e;
+  }
+}

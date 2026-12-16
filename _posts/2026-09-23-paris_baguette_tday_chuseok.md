@@ -1,5 +1,6 @@
 ---
 title: "파리바게뜨 T day 추석 기획전: 선물류 17종 최대 40% 할인 조건 총정리"
+series: "파리바게뜨 할인 혜택"
 classes: wide
 toc: true
 toc_sticky: true

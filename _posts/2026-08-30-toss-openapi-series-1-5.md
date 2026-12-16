@@ -1,5 +1,6 @@
 ---
 title: "토스증권 Open API 시작하기 1~5편 정리, Python 자동매매 입문 로드맵"
+series: "토스증권 Open API 자동매매 개발기"
 classes: wide
 toc: true
 toc_sticky: true

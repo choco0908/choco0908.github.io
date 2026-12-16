@@ -1,0 +1,35 @@
+{% comment %}
+  Links posts that share the same `series` front matter value.
+  include.position == "top": shown only on an older post, pointing to the newest one.
+  include.position == "bottom": the full list of the series, oldest first.
+{% endcomment %}
+{% if page.series %}
+  {% assign series_posts = site.posts | where: "series", page.series | sort: "date" %}
+  {% if series_posts.size > 1 %}
+    {% assign series_latest = series_posts | last %}
+    {% if include.position == "top" %}
+      {% if series_latest.url != page.url %}
+        <aside class="series-nav series-nav--latest" lang="ko">
+          <p>이 글은 <strong>{{ page.series | escape }}</strong>의 지난 회차예요. 최신 글:
+            <a href="{{ series_latest.url | relative_url }}" data-goatcounter-click="series-latest-open" data-goatcounter-title="시리즈 최신 글 클릭">{{ series_latest.title | strip_html | escape_once }}</a>
+          </p>
+        </aside>
+      {% endif %}
+    {% else %}
+      <nav class="series-nav" aria-label="{{ page.series | escape }} 시리즈" lang="ko">
+        <p class="series-nav__title">{{ page.series | escape }} <span>· {{ series_posts.size }}편</span></p>
+        <ol>
+          {% for item in series_posts %}
+            <li>
+              {% if item.url == page.url %}
+                <strong aria-current="page">{{ item.title | strip_html | escape_once }}</strong>
+              {% else %}
+                <a href="{{ item.url | relative_url }}" data-goatcounter-click="series-item-open" data-goatcounter-title="시리즈 목록 글 클릭">{{ item.title | strip_html | escape_once }}</a>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ol>
+      </nav>
+    {% endif %}
+  {% endif %}
+{% endif %}

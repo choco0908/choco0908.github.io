@@ -1,5 +1,6 @@
 ---
 title: "토스증권 Open API 시작하기 (7) - dry-run으로 실제 주문 없이 전략 검증하기"
+series: "토스증권 Open API 자동매매 개발기"
 classes: wide
 toc: true
 toc_sticky: true

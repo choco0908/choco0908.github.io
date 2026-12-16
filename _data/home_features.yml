@@ -1,21 +1,22 @@
 # Paths refer to published posts. Card titles can be shorter than the full titles.
-- post: /life/humidifier-water-change/
-  title: 가습기 물 교체와 물통 관리
-  topic: 가전 관리
-  image: /assets/images/home/humidifier.jpg
+# Picked from Search Console clicks (Sep-Dec 2026). Revisit monthly; see docs/content-guide/github.md.
+- post: /life/starbucks-winter-frequency/
+  title: 스타벅스 윈터 프리퀀시 증정품 비교
+  topic: 시즌 이벤트
+  image: /assets/images/life/20261021_starbucks_winter_cover.png
 
-- post: /life/hard-boiled-egg-storage/
-  title: 삶은 달걀, 냉장고에서 며칠까지 먹을 수 있을까?
-  topic: 식품 보관
-  image: /assets/images/home/boiled-eggs.jpg
-
-- post: /life/air-fryer-parchment-preheat/
-  title: 에어프라이어 종이호일, 예열 전에 넣어도 될까?
-  topic: 주방 가전
-  image: /assets/images/home/air-fryer.jpg
-
-- post: /stock/qqq-qqqm-costs-20261127/
-  title: QQQ와 QQQM 비용 비교
-  topic: 미국주식
-  image: /assets/images/stock/20261127_QQQ_01.png
+- post: /path%20of%20exile/poe19/
+  title: POE 3.30 마녀단 도전과제 40개 한영 정리
+  topic: Path of Exile
+  image: /assets/images/poe/poe330_coven_challenge_rewards.png
   image_fit: contain
+
+- post: /life/travel/korean_air_asiana_tier_match/
+  title: 대한항공·아시아나 등급 매칭 정리
+  topic: 여행
+  image: /assets/images/life/20260916_korean_air_asiana_tier_match_01_ai_cover.png
+
+- post: /python/toss-openapi-07-dry-run-strategy/
+  title: 토스증권 Open API 자동매매, dry-run으로 전략 검증
+  topic: 자동매매 개발기
+  image: /assets/images/python/20260906_toss-openapi-07-dry-run-strategy_01_cover.png

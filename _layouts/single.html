@@ -48,6 +48,7 @@ layout: default
             </nav>
           </aside>
         {% endif %}
+        {% include series-nav.html position="top" %}
         {% if page.url == "/life/air-fryer-parchment-preheat/" and content contains '<h2 id="' %}
           {% assign related_inline = site.posts | where: "url", "/life/microwave-takeout-container/" | first %}
           {% if related_inline %}
@@ -59,6 +60,7 @@ layout: default
         {% else %}
           {{ content }}
         {% endif %}
+        {% include series-nav.html position="bottom" %}
         {% include adsense-display-bottom.html %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn btn--primary">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

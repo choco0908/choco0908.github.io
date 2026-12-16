@@ -1,5 +1,6 @@
 ---
 title: "롯데잇츠 9월 롯데리아 쿠폰: 버거부터 2인팩까지 할인받는 방법"
+series: "롯데리아 이달의 쿠폰"
 classes: wide
 toc: true
 toc_sticky: true

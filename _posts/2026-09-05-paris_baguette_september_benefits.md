@@ -1,5 +1,6 @@
 ---
 title: "2026년 9월 파리바게뜨 할인 혜택 총정리 | 해피포인트·T day·땡겨요·네이버페이"
+series: "파리바게뜨 할인 혜택"
 classes: wide
 toc: true
 toc_sticky: true

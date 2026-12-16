@@ -1,5 +1,6 @@
 ---
 title: "스타벅스 모닝 세트 운영시간: 오전 10시 30분 전 추천 메뉴와 유의사항"
+series: "아침 메뉴 비교"
 classes: wide
 toc: true
 toc_sticky: true
