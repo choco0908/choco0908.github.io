@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261025_dishwasher_detergent_cover.png"
 ---
 
-![열린 식기세척기 문 안쪽의 세제 투입구와 식기 바구니](/assets/images/life/20261025_dishwasher_detergent_cover.png)
+![열린 식기세척기 문 안쪽의 세제 투입구와 식기 바구니](/assets/images/life/20261025_dishwasher_detergent_cover.webp)
 
 식기세척기 전용 세제가 떨어졌다면 일반 주방세제를 조금이라도 대신 넣지 마세요. 손으로 설거지할 때 쓰는 세제와 기기에 넣는 세제는 용도가 달라요.
 
@@ -40,7 +40,7 @@ header:
 
 세제통에 넣지 않았더라도 그릇에 남은 비눗기가 거품의 원인이 될 수 있어요. 주방세제를 뿌려 두었거나 세제를 푼 물에 담갔던 그릇은 잔여 세제를 씻어 낸 뒤 넣으세요. 미리 헹구는 행동 자체보다 세제가 남아 있는지를 구분해야 해요.
 
-![식기세척기 문 안쪽 세제 투입구에 정제 세제를 놓은 모습](/assets/images/life/20261025_dishwasher_detergent_check.png)
+![식기세척기 문 안쪽 세제 투입구에 정제 세제를 놓은 모습](/assets/images/life/20261025_dishwasher_detergent_check.webp)
 
 ## 전용 세제의 양도 제품과 기기에 맞추기
 

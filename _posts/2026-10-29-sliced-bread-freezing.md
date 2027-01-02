@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261029_sliced_bread_freezing_cover.png"
 ---
 
-![먹을 양으로 나눠 봉투에 담은 식빵](/assets/images/life/20261029_sliced_bread_freezing_cover.png)
+![먹을 양으로 나눠 봉투에 담은 식빵](/assets/images/life/20261029_sliced_bread_freezing_cover.webp)
 
 식빵 한 봉지를 조금씩 먹는다면 얼리기 전에 먹을 분량부터 나눠 두세요. 크림이나 고기 같은 속재료가 없는 일반 식빵에 쓰는 방법이에요. 봉지 전체를 해동하지 않고 필요한 양만 꺼낼 수 있어요.
 
@@ -40,7 +40,7 @@ header:
 
 > 판매할 때 담긴 얇은 빵 봉지만 믿고 얼리지 마세요. 냉동용으로 표시된 봉지를 골라 입구를 잘 닫고 공기 노출을 줄여요.
 
-![냉동실 서랍에 소분 봉투로 보관한 식빵](/assets/images/life/20261029_sliced_bread_freezing_check.png)
+![냉동실 서랍에 소분 봉투로 보관한 식빵](/assets/images/life/20261029_sliced_bread_freezing_check.webp)
 
 ## 꺼낸 분량만 실온에서 해동
 

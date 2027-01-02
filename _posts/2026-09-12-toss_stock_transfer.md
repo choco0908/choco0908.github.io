@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/finance/tosssecurities/toss_sto
 
 저도 최근 보유 주식을 토스증권으로 모두 옮긴 뒤에 이벤트 신청을 확인했습니다. 이미 출고 신청과 입고가 끝난 상태여서, 받을 수 있었던 **5만원 혜택을 받지 못했습니다.** 주식을 옮기는 절차 자체보다 이벤트 신청 시점이 먼저라는 점을 이번에 분명히 배웠습니다.
 
-![토스증권 주식 옮기기 이벤트 공식 이미지](/assets/images/life/20260912_toss_stock_transfer_01_stock_transfer.png)
+![토스증권 주식 옮기기 이벤트 공식 이미지](/assets/images/life/20260912_toss_stock_transfer_01_stock_transfer.webp)
 
 ## 혜택을 받는 순서: 신청이 1번입니다
 
@@ -73,7 +73,7 @@ canonical_url: "https://choco0908.github.io/life/finance/tosssecurities/toss_sto
 
 순입고 금액은 토스증권으로 옮긴 금액에서 다시 타사로 출고한 금액을 뺀 값입니다. 신청일부터 90일 동안 출고한 금액은 혜택 계산에서 제외됩니다. 가격 하락으로 잔고 평가액이 줄어드는 것은 순입고 금액에 반영하지 않는다고 안내되어 있습니다.
 
-![토스증권 타사대체출고 관련 공식 이미지](/assets/images/life/20260912_toss_stock_transfer_03_transfer_out.png)
+![토스증권 타사대체출고 관련 공식 이미지](/assets/images/life/20260912_toss_stock_transfer_03_transfer_out.webp)
 
 ## 국내주식 거래 500만원 조건을 현실적으로 보는 법
 

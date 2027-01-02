@@ -49,6 +49,8 @@ layout: default
           </aside>
         {% endif %}
         {% include series-nav.html position="top" %}
+        {% comment %}Load every image after the first one only when the reader scrolls near it.{% endcomment %}
+        {% assign content = content | replace: '<img src=', '<img loading="lazy" src=' | replace_first: '<img loading="lazy" src=', '<img src=' %}
         {% if page.url == "/life/air-fryer-parchment-preheat/" and content contains '<h2 id="' %}
           {% assign related_inline = site.posts | where: "url", "/life/microwave-takeout-container/" | first %}
           {% if related_inline %}
@@ -86,3 +88,7 @@ layout: default
   </article>
 
 </div>
+
+{% if page.id and content contains '<table' %}
+  <script src="{{ '/assets/js/table-scroll-hint.js' | relative_url }}" defer></script>
+{% endif %}

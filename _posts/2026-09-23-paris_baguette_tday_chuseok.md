@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/promotion/parisbaguette/tday/pa
 ---
 추석 선물용 베이커리를 살 계획이라면 **9월 23일부터 27일까지** 파리바게뜨 T day 혜택을 먼저 확인하는 편이 좋습니다. 추석 선물류 17종 가운데 대상 상품 1개에 쿠폰을 적용하면, **정가 2만원 한도에서 최대 8천원**을 할인받습니다. 제목의 최대 40% 할인은 2만원짜리 대상 상품을 고를 때에 해당합니다.
 
-![파리바게뜨 T day 추석 기획전 공식 대표 이미지](/assets/images/life/20260923_paris_baguette_tday_chuseok_cover.png)
+![파리바게뜨 T day 추석 기획전 공식 대표 이미지](/assets/images/life/20260923_paris_baguette_tday_chuseok_cover.webp)
 
 *이미지: SKT T day 파리바게뜨 추석 기획전 공식 이미지*
 

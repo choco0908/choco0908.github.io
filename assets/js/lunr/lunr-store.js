@@ -10,7 +10,7 @@ var store = [
     {%- assign docs = c.docs | where_exp:'doc','doc.search != false' -%}
     {%- for doc in docs -%}
       {%- if doc.header.teaser -%}
-        {%- capture teaser -%}{{ doc.header.teaser }}{%- endcapture -%}
+        {%- capture teaser -%}{% include image-src.html path=doc.header.teaser %}{%- endcapture -%}
       {%- else -%}
         {%- assign teaser = site.teaser -%}
       {%- endif -%}

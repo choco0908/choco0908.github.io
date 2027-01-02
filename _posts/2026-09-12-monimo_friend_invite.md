@@ -72,7 +72,7 @@ canonical_url: "https://choco0908.github.io/life/finance/promotion/monimo_friend
 
 저는 모니모에서 모은 젤리를 펀드에 투자하는 `젤리투자`를 계속 이용하고 있습니다. 2026년 9월 12일 화면 기준으로 지금까지 모은 금액은 **55,067원**, 투자 예정 적립금은 **468원**으로 표시됐습니다. 누적 기간은 186일입니다.
 
-![모니모 젤리투자 현황: 55,067원과 투자 예정 적립금 468원](/assets/images/life/20260912_monimo_friend_invite_04_jelly_investment_user.png)
+![모니모 젤리투자 현황: 55,067원과 투자 예정 적립금 468원](/assets/images/life/20260912_monimo_friend_invite_04_jelly_investment_user.webp)
 *이미지: 사용자 제공 젤리투자 현황 화면, 2026년 9월 12일 기준*
 
 이 금액은 젤리를 모아 투자한 제 개인 현황이며, 수익을 보장하거나 특정 펀드를 권하는 의미는 아닙니다. 그래도 새로 받는 스페셜젤리도 그대로 소멸시키지 않고 모니머니 교환 또는 젤리투자로 이어갈 수 있다는 점은 꽤 쏠쏠했습니다. 젤리투자를 시작했던 방법은 [기존 젤리투자 기록](https://choco0908.tistory.com/50)에 따로 정리해두었습니다.

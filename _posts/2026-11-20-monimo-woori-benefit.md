@@ -18,7 +18,7 @@ header:
   teaser: "/assets/images/life/20261120_monimo_bankbook.png"
 ---
 
-![파란 통장과 동전이 놓인 모습](/assets/images/life/20261120_monimo_bankbook.png)
+![파란 통장과 동전이 놓인 모습](/assets/images/life/20261120_monimo_bankbook.webp)
 
 모니모 우리 매일이자 통장을 처음 만들면 모니머니 7천원, 적금과 예금까지 개설하고 입금 조건을 채우면 최대 2만원을 받을 수 있어요. 이벤트는 **2026년 11월 12일부터 12월 28일까지** 진행해요. 개설 전에 이벤트 동의를 마치고 혜택을 받을 계좌는 지급일까지 유지해야 해요.
 

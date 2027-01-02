@@ -23,7 +23,7 @@ date: 2026-09-06 00:00:00 +0900
 last_modified_at: 2026-09-06T09:00:00+09:00
 canonical_url: "https://choco0908.github.io/life/starbucks_morning_set/"
 ---
-![스타벅스 모닝 세트 운영시간: 오전 10시 30분 전 추천 메뉴와 유의사항 대표 이미지](/assets/images/life/20260906_starbucks_morning_set_1.png)
+![스타벅스 모닝 세트 운영시간: 오전 10시 30분 전 추천 메뉴와 유의사항 대표 이미지](/assets/images/life/20260906_starbucks_morning_set_1.webp)
 *이미지: 사용자 제공 스타벅스 모닝 세트 안내 화면*
 
 스타벅스 모닝 세트는 음료와 푸드를 따로 담는 것보다 간단하게 아침을 해결하기 좋은 선택입니다. 다만 **매장 오픈부터 오전 10시 30분 결제 건까지**라는 시간이 분명하고, 음료와 푸드를 같은 거래로 결제해야 합니다. 출근길에 들를 계획이라면 메뉴보다 이 두 조건을 먼저 기억해두는 편이 좋습니다.
@@ -49,7 +49,7 @@ canonical_url: "https://choco0908.github.io/life/starbucks_morning_set/"
 | 스크램블 에그 베이컨 샌드위치 세트 | 8,900원부터 | 10,400원부터 | 1,500원 |
 | 베이컨 체다 & 오믈렛 샌드위치 세트 | 8,900원부터 | 10,600원부터 | 1,700원 |
 
-![스타벅스 모닝 세트 샌드위치 메뉴와 가격](/assets/images/life/20260906_starbucks_morning_set_2.png)
+![스타벅스 모닝 세트 샌드위치 메뉴와 가격](/assets/images/life/20260906_starbucks_morning_set_2.webp)
 *출처: 사용자 제공 스타벅스 모닝 세트 안내 화면*
 
 ## 아침 상황별 추천 메뉴
@@ -79,7 +79,7 @@ canonical_url: "https://choco0908.github.io/life/starbucks_morning_set/"
 
 ## 주문 전에 꼭 볼 유의사항
 
-![스타벅스 모닝 세트 이용 유의사항](/assets/images/life/20260906_starbucks_morning_set_3.png)
+![스타벅스 모닝 세트 이용 유의사항](/assets/images/life/20260906_starbucks_morning_set_3.webp)
 *출처: 사용자 제공 스타벅스 모닝 세트 안내 화면*
 
 1. **대상 음료와 대상 푸드를 한 번에 구매해야 합니다.** 각각 따로 결제하면 모닝 세트 할인은 적용되지 않습니다.

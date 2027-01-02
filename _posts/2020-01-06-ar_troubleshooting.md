@@ -18,7 +18,7 @@ last_modified_at: 2020-01-06T17:05:00+09:00
 
 Remote 환경에서 개발을 진행하기 위해 핫스팟으로 서버를 호스팅하고 웹페이지에 접속을 시도하였습니다.
 
-<img src='{{ "/assets/images/ar/arjs/geoar-troubleshooting-1.png" | absolute_url }}'>
+<img src='{{ "/assets/images/ar/arjs/geoar-troubleshooting-1.webp" | absolute_url }}'>
 
 호스팅중인 로컬 PC 에서 접속할때는 웹캠이 정상적으로 작동하나 
 

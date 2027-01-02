@@ -95,5 +95,5 @@ found 0 vulnerabilities
 [Express 설치 참고](http://expressjs.com/ko/)
 
 
-<img src='{{ "/assets/images/javascript/nodejs-express-install-1.png" | absolute_url }}'>
+<img src='{{ "/assets/images/javascript/nodejs-express-install-1.webp" | absolute_url }}'>
 

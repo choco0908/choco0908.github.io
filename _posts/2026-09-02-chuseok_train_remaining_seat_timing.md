@@ -27,7 +27,7 @@ canonical_url: "https://choco0908.github.io/life/travel/chuseok_train_remaining_
 
 이 글의 핵심은 단순합니다. `9월 11일 15시`는 첫 잔여석 판매 시작 시점이고, `9월 15일`과 `18일`은 미결제표가 자동 취소되는 시점입니다. 둘을 같은 의미로 보면 헛된 새로고침만 늘어납니다.
 
-![2026 추석 연휴 승차권 예매 안내 및 상세 일정표](/assets/images/life/20260902_korail_chuseok_booking_schedule_2.png)
+![2026 추석 연휴 승차권 예매 안내 및 상세 일정표](/assets/images/life/20260902_korail_chuseok_booking_schedule_2.webp)
 *출처: 사용자 제공 코레일 공식 안내 이미지 / 캡션: 결제 기간, 잔여석 예매, 환불 위약금과 노선별 일정이 포함된 공식 안내표*
 
 ## 날짜별로 보는 잔여석 구매 타임라인

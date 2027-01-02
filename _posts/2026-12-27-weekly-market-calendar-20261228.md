@@ -15,13 +15,13 @@ header:
   teaser: /assets/images/stock/20261227_WEEKCAL_01.png
 ---
 
-![12월 28일부터 1월 1일까지 한국장과 미국장 주간 캘린더, 한국시간 기준](/assets/images/stock/20261227_WEEKCAL_01.png)
+![12월 28일부터 1월 1일까지 한국장과 미국장 주간 캘린더, 한국시간 기준](/assets/images/stock/20261227_WEEKCAL_01.webp)
 
 한국 증시는 이번 주에 사흘만 열립니다. 30일(수)이 올해 마지막 거래일이고 31일과 1월 1일은 쉽니다. 미국 증시는 31일까지 정상 운영하고 1월 1일 하루 휴장합니다.
 
 ## 오늘의 토막영어
 
-![오늘의 토막영어, ex-dividend와 record date와 minutes](/assets/images/stock/20261227_WEEKCAL_02.png)
+![오늘의 토막영어, ex-dividend와 record date와 minutes](/assets/images/stock/20261227_WEEKCAL_02.webp)
 
 이번 주 일정에 나오는 표현으로 골랐습니다.
 
@@ -37,7 +37,7 @@ header:
 
 ## 이번 주 꼭 볼 3가지
 
-![28일 배당주 매수 마감, 30일 국내 증시 폐장과 해외주식 매도 마감, 31일 새벽 4시 연준 의사록](/assets/images/stock/20261227_WEEKCAL_03.png)
+![28일 배당주 매수 마감, 30일 국내 증시 폐장과 해외주식 매도 마감, 31일 새벽 4시 연준 의사록](/assets/images/stock/20261227_WEEKCAL_03.webp)
 
 ### 1. 28일(월), 12월 말 기준 배당주를 살 수 있는 마지막 날
 
@@ -80,7 +80,7 @@ header:
 
 ## 이번 주 배당: 100만원어치 사면 얼마 받을까
 
-![100만원어치를 살 때 세후 예상 배당금, 몬덜리즈 약 6,900원, 리얼티인컴 약 3,900원, 삼성전자는 미정](/assets/images/stock/20261227_WEEKCAL_04.png)
+![100만원어치를 살 때 세후 예상 배당금, 몬덜리즈 약 6,900원, 리얼티인컴 약 3,900원, 삼성전자는 미정](/assets/images/stock/20261227_WEEKCAL_04.webp)
 
 | 종목 | 언제까지 살까(한국시간) | 주당 배당금 | 100만원 기준 세후 |
 | --- | --- | --- | ---: |

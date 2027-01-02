@@ -1,0 +1,2 @@
+{%- comment -%}Returns the lighter .webp copy of an image when _data/webp_images.yml lists one.{%- endcomment -%}
+{{- site.data.webp_images[include.path] | default: include.path -}}

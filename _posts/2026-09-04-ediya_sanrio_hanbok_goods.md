@@ -23,7 +23,7 @@ canonical_url: "https://choco0908.github.io/life/ediya_sanrio_hanbok_goods/"
 ---
 이디야커피의 `산리오 캐릭터즈 이디야 한복 나들이`는 음료를 사고 덤으로 받는 단순 사은품 행사가 아니다. **제조 음료를 포함해 정해진 금액 이상 구매한 뒤, 굿즈별 판매가를 별도로 내는 방식**이다. 그래서 매장에서 무엇을 살지 정하기 전에 최소 구매 조건과 원하는 굿즈의 소재·크기를 같이 보는 편이 낫다.
 
-![이디야커피 산리오 캐릭터즈 한복 나들이 굿즈 4종 공식 가격 안내](/assets/images/life/20260904_ediya_sanrio_goods_overview.png)
+![이디야커피 산리오 캐릭터즈 한복 나들이 굿즈 4종 공식 가격 안내](/assets/images/life/20260904_ediya_sanrio_goods_overview.webp)
 *출처: [이디야커피 산리오 캐릭터즈 한복 나들이 공식 굿즈 페이지](https://ediya.com/sanrio_event/goods.html#c) / 캡션: 제조 음료 포함 구매 조건과 굿즈별 판매가를 안내한 공식 이미지*
 
 ## 한눈에 보는 굿즈 4종
@@ -41,7 +41,7 @@ canonical_url: "https://choco0908.github.io/life/ediya_sanrio_hanbok_goods/"
 
 제조 음료 포함 **5,000원 이상** 구매하면 4,500원에 살 수 있다. PVC와 스틸, 마그넷 소재로 만든 8종 피규어이며 사용 연령은 **8세 이상**이다. 피규어, 키링, 마그넷으로 활용할 수 있고 복주머니 패키지 안에서 랜덤 1종이 나온다.
 
-![이디야 산리오 랜덤 피규어 마그넷 8종 상세](/assets/images/life/20260904_ediya_sanrio_random_figure_magnet.png)
+![이디야 산리오 랜덤 피규어 마그넷 8종 상세](/assets/images/life/20260904_ediya_sanrio_random_figure_magnet.webp)
 *출처: [이디야커피 공식 굿즈 상세](https://ediya.com/sanrio_event/goods.html#c) / 캡션: 8종 캐릭터와 크기, 소재, 사용 연령을 안내한 공식 상세 이미지*
 
 | 캐릭터·디자인 | 크기 |
@@ -61,7 +61,7 @@ canonical_url: "https://choco0908.github.io/life/ediya_sanrio_hanbok_goods/"
 
 인형 파우치 키링은 제조 음료 포함 **8,000원 이상** 구매 시 7,900원이다. 시나모롤과 포차코 2종으로 구성됐다. 에어팟이나 립밤처럼 작은 소지품을 넣어 가방에 달 수 있는 파우치 형태이며, 캐릭터별 커스텀 고리가 달려 있다.
 
-![이디야 산리오 인형 파우치 키링 2종 상세](/assets/images/life/20260904_ediya_sanrio_plush_pouch_keyring.png)
+![이디야 산리오 인형 파우치 키링 2종 상세](/assets/images/life/20260904_ediya_sanrio_plush_pouch_keyring.webp)
 *출처: [이디야커피 공식 굿즈 상세](https://ediya.com/sanrio_event/goods.html#c) / 캡션: 시나모롤·포차코 파우치 키링의 소재, 크기와 고리 구성*
 
 | 항목 | 공식 사양 |
@@ -77,7 +77,7 @@ canonical_url: "https://choco0908.github.io/life/ediya_sanrio_hanbok_goods/"
 
 DIY 한복인형키링은 제조 음료 포함 **8,000원 이상** 구매 시 9,900원이다. 마이멜로디, 쿠로미, 시나모롤, 포차코가 한복을 입은 4종이며, 공식 상세에 **한복 탈착이 가능**하다고 안내돼 있다.
 
-![이디야 산리오 DIY 한복인형키링 4종 상세](/assets/images/life/20260904_ediya_sanrio_diy_hanbok_keyring.png)
+![이디야 산리오 DIY 한복인형키링 4종 상세](/assets/images/life/20260904_ediya_sanrio_diy_hanbok_keyring.webp)
 *출처: [이디야커피 공식 굿즈 상세](https://ediya.com/sanrio_event/goods.html#c) / 캡션: 한복 착탈이 가능한 4종 인형 키링과 소재·크기 안내*
 
 | 항목 | 공식 사양 |
@@ -93,7 +93,7 @@ DIY 한복인형키링은 제조 음료 포함 **8,000원 이상** 구매 시 9,
 
 댕기노리개는 제조 음료 포함 **5,000원 이상** 구매 시 6,900원이다. 마이멜로디와 쿠로미 2종이며, 한복 또는 가방에 달 수 있는 긴 장식 형태다. 길이는 약 25cm다.
 
-![이디야 산리오 댕기노리개 2종 상세](/assets/images/life/20260904_ediya_sanrio_daenggi_norigae.png)
+![이디야 산리오 댕기노리개 2종 상세](/assets/images/life/20260904_ediya_sanrio_daenggi_norigae.webp)
 *출처: [이디야커피 공식 굿즈 상세](https://ediya.com/sanrio_event/goods.html#c) / 캡션: 마이멜로디·쿠로미 댕기노리개의 소재와 길이 안내*
 
 | 항목 | 공식 사양 |

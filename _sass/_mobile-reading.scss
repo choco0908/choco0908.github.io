@@ -1,0 +1,54 @@
+/* Readability and overflow fixes for posts, mainly on phones. */
+.page__title,
+.archive__item-title,
+.page__content h2,
+.page__content h3,
+.page__content h4 {
+  line-height: 1.35;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.page__content,
+.page__meta,
+.page__taxonomy {
+  overflow-wrap: break-word;
+}
+
+.page__content {
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
+  video { height: auto; }
+
+  /* Some old posts set a fixed pixel width inline; keep those scrolling inside the page. */
+  table { max-width: 100%; }
+
+  th,
+  td {
+    word-break: keep-all;
+  }
+}
+
+.page__content .table-scroll-hint {
+  margin: 0 0 .35rem;
+  color: #585b60;
+  font-size: .8rem;
+}
+
+@media (max-width: 47.99em) {
+  .page__content table { font-size: .875rem; }
+
+  .page__lead {
+    margin-bottom: .75rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+}
+
+/* Posts open with the title on small screens; the category menu stays on list pages. */
+@media (max-width: 63.99em) {
+  .sidebar--post { display: none; }
+}

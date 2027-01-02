@@ -14,7 +14,7 @@ header:
   teaser: /assets/images/python/20261226_CDP_01.png
 ---
 
-![사람이 확인을 마친 Chrome에 CDP로 연결](/assets/images/python/20261226_CDP_01.png)
+![사람이 확인을 마친 Chrome에 CDP로 연결](/assets/images/python/20261226_CDP_01.webp)
 
 웹페이지 주소를 등록하면 제목을 함께 읽어 오는 Python CLI 도구를 쓰고 있습니다. 이 도구의 등록 기능이 실행 중인 Chrome에 CDP(Chrome DevTools Protocol)로 연결해 제목을 읽도록 바꿨습니다.
 
@@ -40,7 +40,7 @@ Selenium으로 새 브라우저를 자동 실행한 접속은 Cloudflare에 막�
 
 ## 세 방식은 사용하는 세션이 다릅니다
 
-![requests와 새 Selenium 브라우저는 확인을 마친 Chrome과 세션이 다름](/assets/images/python/20261226_CDP_02.png)
+![requests와 새 Selenium 브라우저는 확인을 마친 Chrome과 세션이 다름](/assets/images/python/20261226_CDP_02.webp)
 
 `requests`는 Chrome과 별개로 동작하는 HTTP 클라이언트입니다. 같은 PC에서 Chrome으로 페이지를 잘 보고 있어도 그 쿠키와 세션 상태를 자동으로 가져오지 않습니다.
 
@@ -52,7 +52,7 @@ CDP는 개발자 도구가 Chrome과 통신할 때 쓰는 프로토콜입니다.
 
 프로젝트에는 실행 중인 Chrome에 연결하는 `--cdp-endpoint` 옵션이 있었습니다. 등록 기능에서도 이 옵션을 쓰도록 수정했습니다.
 
-![Chrome 실행, 직접 확인, CDP 연결, 제목 읽기 순서](/assets/images/python/20261226_CDP_03.png)
+![Chrome 실행, 직접 확인, CDP 연결, 제목 읽기 순서](/assets/images/python/20261226_CDP_03.webp)
 
 ### 1. 디버깅 포트를 열고 Chrome을 실행합니다
 
@@ -122,7 +122,7 @@ if args.add_url:
 
 ## 403을 만났을 때 먼저 볼 것
 
-![403 응답을 받았을 때 URL, 권한, 서버 정책, Cloudflare 확인 여부를 차례로 점검](/assets/images/python/20261226_CDP_04.png)
+![403 응답을 받았을 때 URL, 권한, 서버 정책, Cloudflare 확인 여부를 차례로 점검](/assets/images/python/20261226_CDP_04.webp)
 
 403이 모두 Cloudflare 때문에 생기지는 않습니다. 잘못된 URL, 로그인이나 권한 부족, 서버의 자체 정책도 원인이 될 수 있습니다.
 

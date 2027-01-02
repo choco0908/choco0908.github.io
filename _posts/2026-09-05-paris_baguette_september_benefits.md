@@ -23,7 +23,7 @@ date: 2026-09-06 00:00:00 +0900
 last_modified_at: 2026-09-06T07:00:00+09:00
 canonical_url: "https://choco0908.github.io/life/paris_baguette_september_benefits/"
 ---
-![2026년 9월 파리바게뜨 할인 혜택 총정리 | 해피포인트·T day·땡겨요·네이버페이 대표 이미지](/assets/images/life/20260905_paris_baguette_september_benefits_cover.png)
+![2026년 9월 파리바게뜨 할인 혜택 총정리 | 해피포인트·T day·땡겨요·네이버페이 대표 이미지](/assets/images/life/20260905_paris_baguette_september_benefits_cover.webp)
 *이미지: 사용자 제공 이미지 (파리바게뜨 9월 혜택 안내)*
 
 9월 파리바게뜨 혜택은 매일 같은 할인 하나를 고르는 방식이 아닙니다. **하루짜리 해피포인트·땡겨요 혜택**, **9월 중순부터 이어지는 Npay QR 혜택**, **매주 수요일 신한 슈퍼SOL 혜택**처럼 날짜와 결제 수단이 갈립니다. 장바구니를 먼저 채우기보다, 방문 또는 주문 날짜부터 맞추는 편이 훨씬 유리합니다.

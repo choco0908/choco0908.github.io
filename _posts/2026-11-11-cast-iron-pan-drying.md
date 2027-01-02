@@ -27,7 +27,7 @@ header:
   teaser: "/assets/images/life/20261111_cast_iron_pan_drying_cover.png"
 ---
 
-![싱크대 옆에서 접은 천으로 무쇠팬 안쪽 물기를 닦는 손](/assets/images/life/20261111_cast_iron_pan_drying_cover.png)
+![싱크대 옆에서 접은 천으로 무쇠팬 안쪽 물기를 닦는 손](/assets/images/life/20261111_cast_iron_pan_drying_cover.webp)
 
 시즈닝한 무쇠팬은 씻자마자 보풀 없는 천이나 종이타월로 물기를 닦아 주세요. 물기가 오래 남으면 녹이 생길 수 있어 로지는 건조대에 세워 자연 건조하는 대신 바로 닦아 완전히 말리도록 안내합니다.
 
@@ -39,7 +39,7 @@ header:
 
 팬이 완전히 마르면 종이타월로 기름을 얇게 펴 발라 주세요. 기름이 고인 곳은 타월로 닦아내고 팬은 건조한 곳에 보관합니다.
 
-![종이타월로 마른 무쇠팬 안쪽에 기름을 얇게 펴 바르는 손](/assets/images/life/20261111_cast_iron_pan_drying_oil.png)
+![종이타월로 마른 무쇠팬 안쪽에 기름을 얇게 펴 바르는 손](/assets/images/life/20261111_cast_iron_pan_drying_oil.webp)
 
 법랑 코팅이 된 무쇠팬은 제품별 관리 안내를 따르세요. 로지는 자사 법랑 무쇠팬에 시즈닝이 필요 없다고 설명합니다. 빈 팬을 쿡탑에서 가열하는 것도 피하라고 안내합니다.
 

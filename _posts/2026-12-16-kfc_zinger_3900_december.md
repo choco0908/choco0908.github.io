@@ -20,7 +20,7 @@ canonical_url: "https://choco0908.github.io/life/kfc_zinger_3900_december/"
 
 KFC가 2026년 12월 15일(화)부터 21일(월)까지 일주일 동안 **징거 단품을 3,900원**에 판매합니다. 정상가 5,900원보다 2,000원 낮아 할인율로 따지면 약 34%이고 매장과 KFC 앱(징거벨) 주문에 적용되며 한 번에 최대 2개까지 살 수 있습니다.
 
-![KFC 징거 3,900원 공식 포스터. 정상가 5,900원을 3,900원으로 낮춘 일주일 한정 판매 안내와 장바구니당 2개 제한, 매장 방문·징거벨오더 한정 유의사항](/assets/images/life/20261216_kfc_zinger_3900_01.png)
+![KFC 징거 3,900원 공식 포스터. 정상가 5,900원을 3,900원으로 낮춘 일주일 한정 판매 안내와 장바구니당 2개 제한, 매장 방문·징거벨오더 한정 유의사항](/assets/images/life/20261216_kfc_zinger_3900_01.webp)
 
 *이미지 출처: [KFC 공식 프로모션 페이지](https://www.kfckorea.com/promotion/promotionList/detail/1141)*
 

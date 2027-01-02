@@ -22,7 +22,7 @@ description: "결론부터 말하면 이 오류는 Vanguard가 정상 실행되�
 last_modified_at: 2026-08-20T09:00:00+09:00
 canonical_url: "https://choco0908.github.io/life/lol_vanguard_restart/"
 ---
-![리그 오브 레전드 Vanguard 재시작 오류 화면](/assets/images/life/20260820_lol_vanguard_error.png)
+![리그 오브 레전드 Vanguard 재시작 오류 화면](/assets/images/life/20260820_lol_vanguard_error.webp)
 *출처: 사용자 제공 캡처 / 캡션: 리그 오브 레전드 클라이언트에서 플레이 버튼이 막히고 시스템 재시작 안내가 뜬 상태*
 
 결론부터 말하면 이 오류는 **Vanguard가 정상 실행되지 않을 때** 뜹니다. 바로 재부팅하기 전에 먼저 할 일은 **Riot Client 완전 종료 → Vanguard 서비스 확인 → Riot Vanguard 삭제 후 클라이언트 재설치**입니다. 다만 Riot Vanguard는 윈도우 시작 단계에서 드라이버가 올라가는 구조라, 재설치 후에도 마지막 1회 재부팅이 필요한 경우가 있습니다.
@@ -96,7 +96,7 @@ Vanguard의 핵심 서비스 이름은 **vgc**입니다. 이 서비스가 꺼져
 
 ## 4단계: 롤 클라이언트에서 Vanguard 재설치
 
-![리그 오브 레전드 클라이언트 정상 플레이 버튼](/assets/images/life/20260820_lol_vanguard_reinstall.png)
+![리그 오브 레전드 클라이언트 정상 플레이 버튼](/assets/images/life/20260820_lol_vanguard_reinstall.webp)
 *출처: 사용자 제공 캡처 / 캡션: Vanguard 재설치 후 리그 오브 레전드 클라이언트의 플레이 버튼이 정상 표시된 상태*
 
 Vanguard 삭제 후에는 Riot Client를 다시 실행합니다. 롤 클라이언트가 필요한 파일을 감지하면 Vanguard 설치를 다시 진행합니다.

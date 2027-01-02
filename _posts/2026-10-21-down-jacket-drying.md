@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261021_down_jacket_drying_cover.png"
 ---
 
-![다운 재킷 안쪽의 관리표시를 확인하는 손](/assets/images/life/20261021_down_jacket_drying_cover.png)
+![다운 재킷 안쪽의 관리표시를 확인하는 손](/assets/images/life/20261021_down_jacket_drying_cover.webp)
 
 세탁한 다운 패딩의 충전재가 한쪽에 뭉치면 옷을 망친 건 아닌지 걱정되죠. 젖은 다운은 뭉칠 수 있지만 뭉침만 보고 반드시 덜 말랐거나 회복할 수 없다고 단정하긴 어려워요. 건조를 마치기 전에 제품의 관리표시부터 확인하세요.
 
@@ -44,7 +44,7 @@ header:
 
 깨끗한 건조용 볼이나 테니스공은 다운을 부풀리는 보조 수단으로 안내되기도 해요. 사용할 때는 의류와 건조기 지침을 함께 확인하세요. 공을 넣었다는 이유만으로 건조가 끝났다고 판단하지 않습니다.
 
-![다운 재킷을 평평하게 받쳐 충전재 상태를 가볍게 확인하는 모습](/assets/images/life/20261021_down_jacket_drying_check.png)
+![다운 재킷을 평평하게 받쳐 충전재 상태를 가볍게 확인하는 모습](/assets/images/life/20261021_down_jacket_drying_check.webp)
 
 ## 속까지 마른 뒤 여유 있게 보관해요
 

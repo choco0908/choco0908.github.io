@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/food/suwon/suwon_mandu/"
 
 먼저 결론부터 말하면, 첫 방문이라면 **군만두 1접시와 소고기탕면 또는 볶음면**을 같이 고르는 구성이 가장 이해하기 쉽습니다. 만두만 빠르게 맛보고 싶어도 좋지만, 식사 메뉴가 함께 있는 집이라 둘 이상 방문할 때 특히 선택지가 넓습니다.
 
-![수원만두 군만두 한 접시](/assets/images/life/20260908_suwon_mandu_01_gunmandu.png)
+![수원만두 군만두 한 접시](/assets/images/life/20260908_suwon_mandu_01_gunmandu.webp)
 *출처: 사용자 제공 사진*
 
 ## 방송에 나온 곳, 수원만두 기본 정보
@@ -45,7 +45,7 @@ canonical_url: "https://choco0908.github.io/life/food/suwon/suwon_mandu/"
 
 SBS는 해당 편에서 간이 든 탕수를 이용해 군만두의 쫀득함과 바삭함을 만드는 과정을 소개했습니다. 매장 주소와 대표 메뉴, 운영 정보는 한국관광공사 관광정보 기반 공개 데이터와 최근 매장 정보에서 다시 확인했습니다.
 
-![수원만두 외관과 간판](/assets/images/life/20260908_suwon_mandu_02_exterior.png)
+![수원만두 외관과 간판](/assets/images/life/20260908_suwon_mandu_02_exterior.webp)
 *출처: 사용자 제공 사진*
 
 ## 메뉴와 가격: 처음이면 이 조합부터

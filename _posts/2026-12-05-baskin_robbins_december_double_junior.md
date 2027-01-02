@@ -18,7 +18,7 @@ canonical_url: "https://choco0908.github.io/life/baskin_robbins_december_double_
 
 배스킨라빈스에서 12월 이달의 맛 **길리안 헤이즐넛 프랄린**을 선택하면 싱글레귤러 가격에 **600원**을 더해 더블주니어로 바꿀 수 있습니다. 2026년 12월 1일부터 31일까지 안내된 행사이며, 일부 점포는 제외됩니다.
 
-![배스킨라빈스 길리안 헤이즐넛 프랄린 더블업 공식 포스터. 12월 1~31일 이달의 맛 선택 시 600원 추가](/assets/images/life/20261205_baskin_robbins_double_junior.png)
+![배스킨라빈스 길리안 헤이즐넛 프랄린 더블업 공식 포스터. 12월 1~31일 이달의 맛 선택 시 600원 추가](/assets/images/life/20261205_baskin_robbins_double_junior.webp)
 
 *이미지 제공 배스킨라빈스 공식 프로모션*
 

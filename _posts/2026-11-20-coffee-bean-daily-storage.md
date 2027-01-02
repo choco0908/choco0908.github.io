@@ -27,7 +27,7 @@ header:
   teaser: "/assets/images/life/20261120_coffee_bean_daily_storage_cover.png"
 ---
 
-![그늘진 수납칸에 놓인 불투명한 원두 밀폐용기](/assets/images/life/20261120_coffee_bean_daily_storage_cover.png)
+![그늘진 수납칸에 놓인 불투명한 원두 밀폐용기](/assets/images/life/20261120_coffee_bean_daily_storage_cover.webp)
 
 매일 꺼내 쓰는 볶은 원두는 공기·수분·열·빛을 덜 받게 보관하세요. 냉장고에 넣을지 정하기 전에 용기와 놓는 자리를 먼저 살피는 게 좋아요.
 
@@ -39,7 +39,7 @@ header:
 
 ## 한두 주에 쓸 양을 사고, 내리기 직전에 갈기
 
-![밀폐용기에서 필요한 원두를 스푼으로 덜어내는 손](/assets/images/life/20261120_coffee_bean_daily_storage_scoop.png)
+![밀폐용기에서 필요한 원두를 스푼으로 덜어내는 손](/assets/images/life/20261120_coffee_bean_daily_storage_scoop.webp)
 
 미국 커피협회(NCA)는 한두 주에 쓸 정도로 적은 양을 자주 사도록 권해요. 원두를 미리 모두 갈아 두기보다 커피를 내리기 직전에 필요한 만큼 분쇄하세요. 한두 주는 구매량을 정하는 권고이지 그 뒤 곧바로 먹을 수 없게 된다는 기한은 아니에요.
 

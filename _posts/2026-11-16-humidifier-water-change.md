@@ -27,7 +27,7 @@ header:
   teaser: "/assets/images/life/20261116_humidifier_water_cover.png"
 ---
 
-![가습기 본체 옆에 놓인 물이 조금 남은 투명 물통](/assets/images/life/20261116_humidifier_water_cover.png)
+![가습기 본체 옆에 놓인 물이 조금 남은 투명 물통](/assets/images/life/20261116_humidifier_water_cover.webp)
 
 가정용 이동식 가습기는 매일 남은 물을 모두 비우고 새 물을 채워 주세요. 물통에 오래 고인 물에서는 미생물이 자랄 수 있어요.
 
@@ -39,7 +39,7 @@ header:
 2. 물통을 비워요. 본체에 따로 물이 고이는 곳이 있으면 같이 비워 주세요. 초음파식 가습기의 진동자 쪽에 남은 물은 제품에 표시된 배출 방향을 따라 버려요.
 3. 물이 닿는 곳의 물기를 닦고 사용할 때 새 물을 채워요. 물통의 최대 수위 표시를 지켜 주세요.
 
-![싱크대 위에서 분리한 가습기 물통의 물을 비우는 손](/assets/images/life/20261116_humidifier_water_drain.png)
+![싱크대 위에서 분리한 가습기 물통의 물을 비우는 손](/assets/images/life/20261116_humidifier_water_drain.webp)
 
 ## 매일 물을 갈아도 세척은 따로
 

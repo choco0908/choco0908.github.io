@@ -25,7 +25,7 @@ canonical_url: "https://choco0908.github.io/life/travel/korail_srt_chuseok_ticke
 ---
 2026년 추석 열차표 예매는 **9월 3일 수요일**부터 시작합니다. 올해는 코레일과 SR의 고속철도 통합운영이 9월 1일 시작된 뒤 처음 맞는 명절 예매입니다. 그래서 KTX와 SRT를 따로 예매하던 방식이 바뀌었습니다. 추석 승차권은 이제 **코레일+ 앱과 코레일 홈페이지의 명절 예매 전용 웹페이지**에서 통합해 예매하며, SRT만 이용하던 회원은 통합회원 전환을 먼저 끝내야 합니다.
 
-![고속철도 통합운영 대표 이미지](/assets/images/life/20260902_korail_srt_integrated_rail_representative.png)
+![고속철도 통합운영 대표 이미지](/assets/images/life/20260902_korail_srt_integrated_rail_representative.webp)
 *출처: AI 생성 대표 이미지 / 캡션: 실제 KTX·SRT 차량 또는 역사 사진이 아닌 고속철도 통합운영을 설명하기 위한 연출 이미지*
 
 ## 가장 먼저 확인할 핵심 6가지
@@ -42,7 +42,7 @@ canonical_url: "https://choco0908.github.io/life/travel/korail_srt_chuseok_ticke
 
 이번 예매의 가장 큰 변화는 **별도의 SRT 예매일이 없다는 점**입니다. 수서역을 출발하거나 도착하는 고속열차도 코레일의 통합 일정 안에서 예매합니다. 기존처럼 코레일 예매 뒤 SRT 예매를 한 번 더 시도하는 구조가 아닙니다.
 
-![2026년 추석 연휴 승차권 예매 안내 및 상세 일정표](/assets/images/life/20260902_korail_chuseok_booking_schedule.png)
+![2026년 추석 연휴 승차권 예매 안내 및 상세 일정표](/assets/images/life/20260902_korail_chuseok_booking_schedule.webp)
 *출처: 사용자 제공 코레일 공식 안내 이미지 / 캡션: 예매 대상 기간, 통합회원 조건, 노선별 일정, 매수와 결제·잔여석 판매 기준*
 
 예매는 앱과 홈페이지에서만 진행하며 **역 창구 명절 예매는 없습니다**. 1인당 최대 12매까지 예매할 수 있고, 한 방향은 6매를 넘길 수 없습니다.

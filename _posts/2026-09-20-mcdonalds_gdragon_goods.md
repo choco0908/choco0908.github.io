@@ -23,7 +23,7 @@ date: 2026-09-20 00:00:00 +0900
 last_modified_at: 2026-09-20T09:00:00+09:00
 canonical_url: "https://choco0908.github.io/life/promotion/mcdonalds_gdragon_goods/"
 ---
-![맥도날드 지디 굿즈 출시 일정 총정리: 피스마이너스원 3종 구매 조건 대표 이미지](/assets/images/life/01_mcdonalds_gdragon_instagram_original.jpg)
+![맥도날드 지디 굿즈 출시 일정 총정리: 피스마이너스원 3종 구매 조건 대표 이미지](/assets/images/life/01_mcdonalds_gdragon_instagram_original.webp)
 
 한국맥도날드가 지드래곤이 설립한 패션 브랜드 **피스마이너스원(PEACEMINUSONE)** 과 협업한 한정 굿즈 3종을 공개했습니다. 판매 시작일은 **2026년 9월 28일(월)**, 판매처는 전국 맥도날드 매장 카운터입니다.
 
@@ -48,7 +48,7 @@ canonical_url: "https://choco0908.github.io/life/promotion/mcdonalds_gdragon_goo
 
 기사에서 확인되는 핵심은 `1980년대 유니폼 캡 복각`이라는 점입니다. 실제 색상, 소재, 사이즈, 판매 가격처럼 별도로 공지되지 않은 사양은 매장 구매 전 확인이 필요합니다.
 
-![맥도날드 x 피스마이너스원 빈티지 캡 원본 이미지](/assets/images/life/04_mcdonalds_gdragon_instagram_original.jpg)
+![맥도날드 x 피스마이너스원 빈티지 캡 원본 이미지](/assets/images/life/04_mcdonalds_gdragon_instagram_original.webp)
 *이미지 출처: [인스타그램 @jiyongchy818 원본 게시물](https://www.instagram.com/p/DdbuKpymjMj/)*
 
 {% include adsense-inarticle.html %}
@@ -72,7 +72,7 @@ canonical_url: "https://choco0908.github.io/life/promotion/mcdonalds_gdragon_goo
 | 데이지 꽃 핀 | 한쪽 잎이 빠진 데이지 꽃의 중심에 햄버거 참깨 빵 요소를 표현 |
 | 후렌치 후라이 핀 | 감자튀김 패키지에 피스마이너스원 레드 시그니처 라인을 적용 |
 
-![맥도날드 x 피스마이너스원 굿즈 원본 이미지](/assets/images/life/02_mcdonalds_gdragon_instagram_original.jpg)
+![맥도날드 x 피스마이너스원 굿즈 원본 이미지](/assets/images/life/02_mcdonalds_gdragon_instagram_original.webp)
 *이미지 출처: [인스타그램 @jiyongchy818 원본 게시물](https://www.instagram.com/p/DdbuKpymjMj/)*
 
 ## 헷갈리지 않게 정리: 메뉴 출시일과 굿즈 판매일

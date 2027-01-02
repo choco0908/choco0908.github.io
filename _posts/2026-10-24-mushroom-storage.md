@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261024_mushroom_storage_cover.png"
 ---
 
-![종이봉투에 담은 생양송이를 냉장고 선반에 둔 모습](/assets/images/life/20261024_mushroom_storage_cover.png)
+![종이봉투에 담은 생양송이를 냉장고 선반에 둔 모습](/assets/images/life/20261024_mushroom_storage_cover.webp)
 
 생양송이는 사 온 뒤 곧 냉장하고 씻고 자르는 일은 조리 직전으로 미루세요. 한 팩을 한꺼번에 씻어 두기보다 먹을 분량만 꺼내 손질하면 보관할 양송이에 불필요한 물이 닿는 일을 줄일 수 있어요.
 
@@ -42,7 +42,7 @@ header:
 
 > 종이봉투에 넣었다고 모든 양송이의 보관 가능 기간이 같아지는 것은 아니에요. 구입한 제품의 안내와 상태를 함께 보고 특정 날짜까지 무조건 괜찮다고 판단하지 마세요.
 
-![짧게 헹군 양송이의 물기를 깨끗한 천으로 닦는 모습](/assets/images/life/20261024_mushroom_storage_check.png)
+![짧게 헹군 양송이의 물기를 깨끗한 천으로 닦는 모습](/assets/images/life/20261024_mushroom_storage_check.webp)
 
 ## 쓸 만큼만 짧게 헹구고 물기 닦기
 

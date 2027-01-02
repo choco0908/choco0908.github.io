@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261018_kettle_limescale_cover.png"
 ---
 
-![전기포트 안쪽 바닥에 남은 작은 흰 자국](/assets/images/life/20261018_kettle_limescale_cover.png)
+![전기포트 안쪽 바닥에 남은 작은 흰 자국](/assets/images/life/20261018_kettle_limescale_cover.webp)
 
 전기포트 바닥에 작은 흰 자국이 생겼다면 먼저 모델 설명서의 석회질 제거 항목을 확인해 보세요. 물의 경도에 따라 쌓인 석회질일 수 있지만 색과 모양만으로 성분을 확정할 수는 없어요.
 
@@ -42,7 +42,7 @@ header:
 
 본체와 받침대는 물에 담그지 않습니다. 외부를 닦을 때도 거친 연마 도구는 피하세요.
 
-![받침대에서 분리한 전기포트 안에 깨끗한 물을 붓는 모습](/assets/images/life/20261018_kettle_limescale_rinse.png)
+![받침대에서 분리한 전기포트 안에 깨끗한 물을 붓는 모습](/assets/images/life/20261018_kettle_limescale_rinse.webp)
 
 ## 제거 뒤 헹굼까지 마쳐야 해요
 

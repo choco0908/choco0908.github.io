@@ -22,7 +22,7 @@ header:
 
 If you live in Korea but don't have the local apps set up, start with McDonald's and Burger King. Both have snacks from 1,000 won, and neither notice asks for an app or a membership. KFC's all-day 1+1 chicken is the bigger deal, but you have to be a KFC member, and it ends on Sunday, January 3.
 
-![This week's food deals in Korea: McDonald's coffee 1,000 won, Burger King cheeseburger 2,500 won, KFC six hot wings 5,900 won, Starbucks marked food 30 percent off after 7 pm](/assets/images/life/20261231_korea_food_deals_01.png)
+![This week's food deals in Korea: McDonald's coffee 1,000 won, Burger King cheeseburger 2,500 won, KFC six hot wings 5,900 won, Starbucks marked food 30 percent off after 7 pm](/assets/images/life/20261231_korea_food_deals_01.webp)
 
 ## Deals at a glance
 

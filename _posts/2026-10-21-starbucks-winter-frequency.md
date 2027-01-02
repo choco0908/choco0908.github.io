@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261021_starbucks_winter_cover.png"
 ---
 
-![선반과 옷걸이에 놓인 스타벅스 겨울 프리퀀시 증정품](/assets/images/life/20261021_starbucks_winter_cover.png)
+![선반과 옷걸이에 놓인 스타벅스 겨울 프리퀀시 증정품](/assets/images/life/20261021_starbucks_winter_cover.webp)
 
 스피커를 고를지, 가방을 고를지 고민된다면 색상보다 규격과 구성을 먼저 비교해 보세요. 2026 스타벅스 윈터 e-프리퀀시는 스피커 2종·가방 3종·2027 플래너 3종을 기본 증정품으로 준비했어요. 가방은 색상에 따라 크기가 다르고 플래너는 기록 방식과 커버가 달라집니다.
 
@@ -48,7 +48,7 @@ header:
 
 LEXON과 협업한 포터블 스피커예요. 버튼 하나로 전원과 블루투스 페어링을 조작하고 카라비너가 본체와 이어져 있어요. 공식 안내상 LEXON MINO T와 동일한 성능이며 MINO T 두 대를 연결하면 스테레오로 사용할 수 있습니다.
 
-![그린과 핑크 포터블 스피커와 카라비너 모양](/assets/images/life/20261021_starbucks_winter_speaker.png)
+![그린과 핑크 포터블 스피커와 카라비너 모양](/assets/images/life/20261021_starbucks_winter_speaker.webp)
 
 크기는 약 **W5.3×H9.7×D3.4cm**, 무게는 약 115g이에요. USB Type-C로 충전하며 약 2~3시간이 걸립니다. 케이블은 포함되지만 충전기는 별도예요.
 
@@ -58,7 +58,7 @@ LEXON과 협업한 포터블 스피커예요. 버튼 하나로 전원과 블루�
 
 코듀로이 백은 아이보리가 small, 그린이 medium이에요. **색상에 따라 크기도 다르기 때문에** 넣을 물건을 생각하며 골라야 해요.
 
-![아이보리·그린 코듀로이 백과 아이보리 캔버스 토트백](/assets/images/life/20261021_starbucks_winter_bags.png)
+![아이보리·그린 코듀로이 백과 아이보리 캔버스 토트백](/assets/images/life/20261021_starbucks_winter_bags.webp)
 
 | 제품 | 가로×높이×폭 |
 | --- | --- |
@@ -76,7 +76,7 @@ LEXON과 협업한 포터블 스피커예요. 버튼 하나로 전원과 블루�
 
 MOLESKINE과 협업한 2027 플래너는 기록 방식으로 나뉘어요. 날짜에 맞춰 쓰는 데일리는 아이보리·핑크, 자유롭게 기록하는 언데이티드는 그린입니다.
 
-![아이보리·핑크 데일리와 그린 언데이티드 2027 플래너](/assets/images/life/20261021_starbucks_winter_planner.png)
+![아이보리·핑크 데일리와 그린 언데이티드 2027 플래너](/assets/images/life/20261021_starbucks_winter_planner.webp)
 
 | 구분 | 데일리 | 언데이티드 |
 | --- | --- | --- |
@@ -90,13 +90,13 @@ MOLESKINE과 협업한 2027 플래너는 기록 방식으로 나뉘어요. 날�
 
 추가품은 기본 증정품과 적립 조건이 달라요. **17잔 완성 후 일반 e-스티커를 더 모아** 아래 4종 중 하나를 선택하는 방식입니다. 추가품도 한정 수량으로 선착순 증정돼요.
 
-![기본 17잔과 추가 e-스티커 5개·10개의 증정 조건](/assets/images/life/20261021_starbucks_winter_conditions.png)
+![기본 17잔과 추가 e-스티커 5개·10개의 증정 조건](/assets/images/life/20261021_starbucks_winter_conditions.webp)
 
 ### 북 커버는 일반 e-스티커 10개 추가
 
 북 커버는 **11월 19일(목)부터 예약**할 수 있어요. 그린 코듀로이와 아이보리 캔버스 두 타입이며 책·플래너·업무 노트를 감싸는 용도예요.
 
-![그린 코듀로이 북 커버와 손잡이가 달린 아이보리 북 커버](/assets/images/life/20261021_starbucks_winter_bookcover.png)
+![그린 코듀로이 북 커버와 손잡이가 달린 아이보리 북 커버](/assets/images/life/20261021_starbucks_winter_bookcover.webp)
 
 접었을 때 W25×H16cm, 펼쳤을 때 W34×H25cm예요. ±1cm 오차가 있고 손잡이는 제외한 규격입니다. 공식 소재 표기는 두 타입 모두 겉감·안감 폴리에스터 100%이므로 아이보리의 ‘캔버스’라는 이름을 면 소재로 읽지 않도록 주의하세요.
 
@@ -104,7 +104,7 @@ MOLESKINE과 협업한 2027 플래너는 기록 방식으로 나뉘어요. 날�
 
 MOLESKINE과 협업한 미니 노트 키링은 **10월 30일(금)부터 예약**할 수 있어요. 아이보리와 핑크 두 색상이며 약 4.5×6.8cm의 작은 노트에 192페이지가 들어 있어요.
 
-![아이보리와 핑크 미니 노트 키링](/assets/images/life/20261021_starbucks_winter_keyring.png)
+![아이보리와 핑크 미니 노트 키링](/assets/images/life/20261021_starbucks_winter_keyring.webp)
 
 고리가 달려 가방 등에 걸 수 있고 패키지 박스와 함께 제공돼요. 북 커버와 미니 노트 키링도 만 14세 이상 사용 제품입니다.
 

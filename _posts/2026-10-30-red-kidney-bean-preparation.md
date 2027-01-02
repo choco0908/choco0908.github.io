@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261030_red_kidney_bean_preparation_cover.png"
 ---
 
-![말린 붉은 강낭콩과 물을 담은 유리그릇](/assets/images/life/20261030_red_kidney_bean_preparation_cover.png)
+![말린 붉은 강낭콩과 물을 담은 유리그릇](/assets/images/life/20261030_red_kidney_bean_preparation_cover.webp)
 
 수프나 칠리에 말린 붉은 강낭콩을 넣는다면 불림 뒤 끓이는 과정까지 준비하세요. 불리기만 해서는 끝나지 않아요. 여기서는 다른 콩이 아닌 붉은 강낭콩(red kidney beans)의 건조품을 다뤄요.
 
@@ -38,7 +38,7 @@ header:
 
 > 이 시간은 FDA가 안내한 불림·끓임 조건이에요. 모든 조리기기의 총 조리시간이나 원하는 식감의 완성을 보장하는 시간은 아니에요.
 
-![뚜껑 없는 스테인리스 냄비에서 물과 함께 끓는 붉은 강낭콩](/assets/images/life/20261030_red_kidney_bean_preparation_check.png)
+![뚜껑 없는 스테인리스 냄비에서 물과 함께 끓는 붉은 강낭콩](/assets/images/life/20261030_red_kidney_bean_preparation_check.webp)
 
 ## 슬로쿠커로 끓임을 대신하지 않기
 
