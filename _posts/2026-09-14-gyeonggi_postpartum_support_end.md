@@ -38,7 +38,7 @@ canonical_url: "https://choco0908.github.io/life/welfare/gyeonggi/gyeonggi_postp
 | 신청 전제 | 출생신고 후 신청 가능 |
 | 신청 경로 | 출생신고 관할 읍·면·동 행정복지센터 방문 또는 경기민원24 |
 
-![출산 지원 제도 확인을 위한 서류와 아기 양말](/assets/images/life/20260914_gyeonggi_postpartum_support_01_ai_cover.png)
+![출산 지원 제도 확인을 위한 서류와 아기 양말](/assets/images/life/20260914_gyeonggi_postpartum_support_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 무엇이 바뀌는 건가요?

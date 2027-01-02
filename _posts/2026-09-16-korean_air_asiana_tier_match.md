@@ -25,7 +25,7 @@ canonical_url: "https://choco0908.github.io/life/travel/korean_air_asiana_tier_m
 ---
 대한항공과 아시아나항공의 통합일은 **2026년 12월 17일**입니다. 아시아나클럽 우수회원은 그날 통합 대한항공의 대응 등급으로 자동 매칭되고, 현재 보유한 등급의 유효기간도 이어집니다. 다만 등급 이름만 바뀌는 것은 아닙니다. 통합일부터는 기존 아시아나 우수회원 혜택이 끝나고, **대한항공 등급별 혜택과 이용 조건**이 적용됩니다.
 
-![공항 라운지와 여행 준비물을 담은 대한항공 아시아나 우수회원 통합 대표 이미지](/assets/images/life/20260916_korean_air_asiana_tier_match_01_ai_cover.png)
+![공항 라운지와 여행 준비물을 담은 대한항공 아시아나 우수회원 통합 대표 이미지](/assets/images/life/20260916_korean_air_asiana_tier_match_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 30초 핵심 정리
@@ -51,7 +51,7 @@ canonical_url: "https://choco0908.github.io/life/travel/korean_air_asiana_tier_m
 | 다이아몬드 | 24개월 | 모닝캄 셀렉트 | 새 기간제 등급, 24개월 유지 |
 | 골드 | 24개월 | 모닝캄 클럽 | 24개월 유지 |
 
-![공항에서 등급별 혜택을 비교하는 모습을 상징하는 무브랜드 멤버십 카드 이미지](/assets/images/life/20260916_korean_air_asiana_tier_match_02_ai_tier_cards.png)
+![공항에서 등급별 혜택을 비교하는 모습을 상징하는 무브랜드 멤버십 카드 이미지](/assets/images/life/20260916_korean_air_asiana_tier_match_02_ai_tier_cards.webp)
 *이미지: AI 생성 본문 이미지*
 
 > 기간제 다이아몬드 플러스와 다이아몬드는 통합 뒤 동일하게 모닝캄 셀렉트가 됩니다. 반면 평생 다이아몬드 플러스는 모닝캄 프리미엄으로 매칭됩니다. 이름이 비슷해도 자격 기간과 최종 등급이 다르니 현재 회원카드의 자격 유형부터 확인하는 편이 좋습니다.
@@ -85,7 +85,7 @@ canonical_url: "https://choco0908.github.io/life/travel/korean_air_asiana_tier_m
 
 아시아나 등급 매칭 결과와 기존 대한항공 우수회원 등급을 모두 가진 사람은 둘 중 높은 등급을 최종 적용받습니다. 별도 신청으로 둘을 골라야 하는 방식이 아니라, 통합 시점에 높은 쪽이 반영되는 구조입니다.
 
-![우선 서비스와 공항 라운지 이용을 상징하는 여행 가방 이미지](/assets/images/life/20260916_korean_air_asiana_tier_match_03_ai_priority_travel.png)
+![우선 서비스와 공항 라운지 이용을 상징하는 여행 가방 이미지](/assets/images/life/20260916_korean_air_asiana_tier_match_03_ai_priority_travel.webp)
 *이미지: AI 생성 본문 이미지*
 
 ## 마일리지 전환을 생각한다면 등급도 다시 볼 수 있습니다

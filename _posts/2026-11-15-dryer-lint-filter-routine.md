@@ -27,7 +27,7 @@ header:
   teaser: "/assets/images/life/20261115_dryer_lint_filter_cover.png"
 ---
 
-![문을 연 건조기 앞에서 보풀이 붙은 먼지 필터를 든 손](/assets/images/life/20261115_dryer_lint_filter_cover.png)
+![문을 연 건조기 앞에서 보풀이 붙은 먼지 필터를 든 손](/assets/images/life/20261115_dryer_lint_filter_cover.webp)
 
 건조기를 한 번 돌렸다면 먼지 필터에 붙은 보풀을 걷어 주세요. 물로 씻는 주기는 모델 설명서를 확인하세요. 보풀이 필터 망을 막으면 공기 흐름이 줄고 빨래가 마르는 데 시간이 더 걸릴 수 있어요.
 
@@ -41,7 +41,7 @@ LG전자 고객지원의 일부 모델 안내는 큰 보풀을 먼저 걷어 낸
 
 물로 씻은 필터는 물기가 모두 마른 뒤 끼워 주세요. 삼성전자서비스는 분리한 필터를 그늘에 세워 말리라고 안내합니다. LG전자에 따르면 망에 물기가 남으면 건조 성능이 떨어지거나 냄새가 날 수 있어요.
 
-![수건 위에 세워 말리는 물방울 맺힌 먼지 필터](/assets/images/life/20261115_dryer_lint_filter_drying.png)
+![수건 위에 세워 말리는 물방울 맺힌 먼지 필터](/assets/images/life/20261115_dryer_lint_filter_drying.webp)
 
 ## 바깥 필터의 청소 주기
 

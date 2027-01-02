@@ -21,7 +21,7 @@ date: 2026-09-05 00:00:00 +0900
 last_modified_at: 2026-09-05T09:00:00+09:00
 canonical_url: "https://choco0908.github.io/life/claude_codex_prompt_patterns/"
 ---
-![Claude Code 명령어, 헷갈리는 /cost·/plan·STEP-BY-STEP 한 번에 정리 대표 이미지](/assets/images/life/20260905_claude_codex_prompt_github_cover.png)
+![Claude Code 명령어, 헷갈리는 /cost·/plan·STEP-BY-STEP 한 번에 정리 대표 이미지](/assets/images/life/20260905_claude_codex_prompt_github_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 Claude Code 명령어를 보다 보면 `/cost`, `/plan`, `/clear` 옆에 `/STEP-BY-STEP`, `/TLDR`, `/ELI5`까지 한꺼번에 등장합니다. 처음에는 전부 입력하면 작동하는 숨은 기능처럼 보이죠. 그런데 여기에는 실제 Claude Code 명령과, 자주 쓰는 프롬프트를 짧게 부르는 이름이 섞여 있습니다. **둘 다 쓸모 있지만, 쓰는 방법은 다릅니다.**

@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261027_microwave_takeout_container_cover.png"
 ---
 
-![전자레인지 앞에 놓인 포장용기와 음식 그릇](/assets/images/life/20261027_microwave_takeout_container_cover.png)
+![전자레인지 앞에 놓인 포장용기와 음식 그릇](/assets/images/life/20261027_microwave_takeout_container_cover.webp)
 
 배달 음식을 데울 때 포장용기까지 그대로 써도 되는지는 제품 안내에 달려 있어요. 음식이 담겨 왔다는 이유만으로 전자레인지에 넣을 수 있는 건 아니에요.
 
@@ -42,7 +42,7 @@ header:
 
 덮개를 사용할 때는 증기가 빠질 작은 틈을 남겨요. 랩을 씌운다면 음식에 닿지 않게 여유를 두세요.
 
-![음식 그릇 위에 증기 구멍이 있는 덮개를 얹은 모습](/assets/images/life/20261027_microwave_takeout_container_check.png)
+![음식 그릇 위에 증기 구멍이 있는 덮개를 얹은 모습](/assets/images/life/20261027_microwave_takeout_container_check.webp)
 
 ## 일회용 표시와 반복 사용 구분하기
 

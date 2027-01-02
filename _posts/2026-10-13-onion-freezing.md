@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261013_onion_freezing_cover.png"
 ---
 
-![손질한 양파와 냉동용 지퍼백에 담은 다진 양파](/assets/images/life/20261013_onion_freezing_cover.png)
+![손질한 양파와 냉동용 지퍼백에 담은 다진 양파](/assets/images/life/20261013_onion_freezing_cover.webp)
 
 볶음에 쓸 양파를 얼린다면 봉투에 담기 전 조각부터 얼려 보세요. 트레이에서 먼저 굳혀 나누어 담으면 필요한 양을 꺼내 쓰기 편해요.
 
@@ -44,7 +44,7 @@ header:
 
 포장할 때는 **봉투 속 공기를 가능한 한 줄여** 밀봉하세요. 양파 냄새가 다른 식품으로 옮는 것을 줄이려면 봉투를 이중으로 쓰세요.
 
-![트레이에 펼친 다진 양파와 지퍼백에 담은 양파 조각](/assets/images/life/20261013_onion_freezing_tray.png)
+![트레이에 펼친 다진 양파와 지퍼백에 담은 양파 조각](/assets/images/life/20261013_onion_freezing_tray.webp)
 
 양파를 몇 시간 얼릴지 정하기보다 조각이 실제로 굳었는지 확인하세요. 이 방식이 보관 내내 조각이 하나도 붙지 않는다는 보장은 아니에요.
 

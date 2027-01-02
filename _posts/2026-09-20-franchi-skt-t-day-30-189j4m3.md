@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/franchi-skt-t-day-30-189j4m3/"
 ---
 SKT의 `매드포갈릭 · T day 30% 할인`은 2026-09-30부터 2026-10-04까지 적용되는 공식 안내 기반 혜택입니다. 핵심은 30% 할인이며, 결제 전에는 아래 조건을 먼저 보면 편합니다.
 
-![SKT 매드포갈릭 · T day 30% 할인 공식 이미지](/assets/images/life/20260920_franchi-skt-t-day-30-189j4m3_cover.png)
+![SKT 매드포갈릭 · T day 30% 할인 공식 이미지](/assets/images/life/20260920_franchi-skt-t-day-30-189j4m3_cover.webp)
 
 *이미지: SKT 공식 이벤트 공식 이벤트 이미지 (Franchi 상세 페이지)*
 

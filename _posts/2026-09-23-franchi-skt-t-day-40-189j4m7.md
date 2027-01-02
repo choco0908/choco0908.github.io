@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/franchi-skt-t-day-40-189j4m7/"
 ---
 SKT의 `파리바게뜨 · T day 추석 기획전 최대 40% 할인`은 2026-09-23부터 2026-09-27까지 적용되는 공식 안내 기반 혜택입니다. 핵심은 추석 기획전 최대 40% 할인이며, 결제 전에는 아래 조건을 먼저 보면 편합니다.
 
-![SKT 파리바게뜨 · T day 추석 기획전 최대 40% 할인 공식 이미지](/assets/images/life/20260923_franchi-skt-t-day-40-189j4m7_cover.png)
+![SKT 파리바게뜨 · T day 추석 기획전 최대 40% 할인 공식 이미지](/assets/images/life/20260923_franchi-skt-t-day-40-189j4m7_cover.webp)
 
 *이미지: SKT 공식 이벤트 공식 이벤트 이미지 (Franchi 상세 페이지)*
 

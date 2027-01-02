@@ -31,7 +31,7 @@ header:
 
 **무한매수법은 자금을 나누어 반복 매수하고 매도 기준에 따라 투자 구간을 마치는 방식이에요.** 출발점은 라오어 작가의 모델입니다. 나는 소수점 매수와 수익 목표 관리, 여러 사이클 구분을 더해 운용하고 있어요.
 
-![운용 중인 Cycle Map을 바탕으로 수치를 가린 공개용 편집본](/assets/images/python/20261009_infinite-buy-practice-01-introduction_screen_redacted.png)
+![운용 중인 Cycle Map을 바탕으로 수치를 가린 공개용 편집본](/assets/images/python/20261009_infinite-buy-practice-01-introduction_screen_redacted.webp)
 
 운용 화면의 종목·상태를 남긴 공개용 편집본이에요. 금액·수량 등은 가렸습니다.
 

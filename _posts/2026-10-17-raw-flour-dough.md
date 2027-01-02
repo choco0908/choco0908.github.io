@@ -24,7 +24,7 @@ header:
   teaser: "/assets/images/life/20261017_raw_flour_cover.png"
 ---
 
-![그릇에 담긴 밀가루 반죽과 옆에 내려놓은 주걱](/assets/images/life/20261017_raw_flour_cover.png)
+![그릇에 담긴 밀가루 반죽과 옆에 내려놓은 주걱](/assets/images/life/20261017_raw_flour_cover.webp)
 
 달걀을 넣지 않은 밀가루 반죽도 익히기 전에는 맛보지 마세요. 일반 밀가루 대부분이 날재료라서 달걀을 빼는 것만으로 생반죽을 먹어도 되는 건 아니에요.
 
@@ -32,7 +32,7 @@ header:
 
 밀을 곱게 빻거나 표백하는 과정은 유해균을 없애는 처리가 아니에요. 모든 밀가루 봉지가 오염됐다는 뜻은 아니지만 생으로 먹을 수 있다고 가정해서는 안 돼요.
 
-![닫힌 오븐 안에서 굽고 있는 쿠키 트레이](/assets/images/life/20261017_raw_flour_cooking.png)
+![닫힌 오븐 안에서 굽고 있는 쿠키 트레이](/assets/images/life/20261017_raw_flour_cooking.webp)
 
 ## 조리 기준은 레시피와 포장에서
 

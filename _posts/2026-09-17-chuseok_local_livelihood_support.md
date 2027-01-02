@@ -27,7 +27,7 @@ canonical_url: "https://choco0908.github.io/life/finance/chuseok_local_livelihoo
 
 토스뱅크가 8월 26일에 정리한 현황을 출발점으로, 9월 17일 기준 지자체 공고·전용 신청 페이지·지자체 발표을 다시 확인했습니다. 아래 표는 금액과 신청 일정까지 확인된 10개 시·군입니다. 지급을 검토한다는 보도만 있거나 최신 공고를 찾지 못한 지역은 확정 표에서 제외했습니다.
 
-![추석 민생지원금과 지역 소비를 상징하는 전통시장 장면](/assets/images/life/20260917_chuseok_local_livelihood_support_01_ai_cover.png)
+![추석 민생지원금과 지역 소비를 상징하는 전통시장 장면](/assets/images/life/20260917_chuseok_local_livelihood_support_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 먼저 확인할 3가지
@@ -61,7 +61,7 @@ canonical_url: "https://choco0908.github.io/life/finance/chuseok_local_livelihoo
 
 지원금을 받는 곳보다 **내 주소가 기준일에 어디였는지**가 먼저입니다. 최근 전입·전출했다면 현재 사는 곳만 보고 방문하지 말고, 해당 공고의 기준일과 계속 거주 요건을 확인하세요.
 
-![신청 전 기준일과 준비물을 확인하는 모습을 담은 이미지](/assets/images/life/20260917_chuseok_local_livelihood_support_02_ai_checklist.png)
+![신청 전 기준일과 준비물을 확인하는 모습을 담은 이미지](/assets/images/life/20260917_chuseok_local_livelihood_support_02_ai_checklist.webp)
 
 {% include adsense-inarticle.html %}
 
@@ -92,7 +92,7 @@ canonical_url: "https://choco0908.github.io/life/finance/chuseok_local_livelihoo
 
 부안·속초·나주는 11월 30일, 함평·의령·통영·완주·고창·영동은 12월 31일을 사용기한으로 안내합니다. 지원금을 받았다고 끝이 아닙니다. 사용기한이 지나면 남은 잔액이 소멸될 수 있으므로, 동네 가맹점에서 쓸 계획까지 세워두는 편이 좋습니다.
 
-![지역 가맹점에서 지원금 사용을 상징하는 결제 장면](/assets/images/life/20260917_chuseok_local_livelihood_support_03_ai_local_spending.png)
+![지역 가맹점에서 지원금 사용을 상징하는 결제 장면](/assets/images/life/20260917_chuseok_local_livelihood_support_03_ai_local_spending.webp)
 
 ## 헷갈리기 쉬운 점
 

@@ -22,7 +22,7 @@ canonical_url: "https://choco0908.github.io/life/momstouch_demon_slayer_collabor
 ---
 맘스터치가 `귀멸의 칼날: 무한성편` 재개봉을 기념해 굿즈 포함 세트 2종을 내놨다. 기간은 **2026년 9월 1일~9월 28일**. 선택지는 분명하다. 치킨과 버거를 넉넉히 먹으면서 문이 열리는 조명 굿즈를 노릴지, 버거 2개 구성에 메탈 일륜도 키링을 받을지다.
 
-![맘스터치 귀멸의 칼날 무한성편 콜라보 세트 공식 포스터](/assets/images/life/20260904_momstouch_demon_slayer_collaboration.png)
+![맘스터치 귀멸의 칼날 무한성편 콜라보 세트 공식 포스터](/assets/images/life/20260904_momstouch_demon_slayer_collaboration.webp)
 *출처: [맘스터치 - 버거&치킨 공식 Facebook 게시물](https://www.facebook.com/photo/?fbid=1513553847477032&set=a.628261352672957) / 캡션: LED 아크릴 스탠드 세트와 메탈 일륜도 키링 세트의 공식 가격 및 랜덤 굿즈 구성*
 
 ## 먼저 볼 핵심 정보

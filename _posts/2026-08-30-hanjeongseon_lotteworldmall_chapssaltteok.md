@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/hanjeongseon_lotteworldmall_cha
 ---
 롯데월드몰에서 식사 뒤 포장할 디저트를 찾는다면 한정선은 **생과일 찹쌀떡과 그릭요거트 찹쌀떡**을 한 번에 비교할 수 있는 선택지입니다. 한정선 잠실 롯데월드몰점은 2026년 4월 문을 열었고, 오픈과 함께 생딸기·망고·멜론을 활용한 그릭요거트 찹쌀떡 3종을 공개했습니다. 메뉴는 계절과 한정 수량에 따라 바뀔 수 있으니, 이 글은 방문 전 고르는 기준에 초점을 맞췄습니다.
 
-![과일 찹쌀떡 대표 연출 이미지](/assets/images/life/20260830_hanjeongseon_fruit_mochi_representative.png)
+![과일 찹쌀떡 대표 연출 이미지](/assets/images/life/20260830_hanjeongseon_fruit_mochi_representative.webp)
 
 ## 한정선 롯데월드몰점에서 볼 메뉴의 큰 흐름
 

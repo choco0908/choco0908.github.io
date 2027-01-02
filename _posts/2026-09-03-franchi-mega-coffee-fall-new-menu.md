@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/franchi-mega-coffee-fall-new-me
 ---
 메가MGC커피의 `가을시즌 신메뉴 출시`은 2026-09-03부터 2026-09-30까지 적용되는 공식 안내 기반 혜택입니다. 핵심은 300원 할인 쿠폰 제공이며, 결제 전에는 아래 조건을 먼저 보면 편합니다.
 
-![메가MGC커피 가을시즌 신메뉴 출시 공식 이미지](/assets/images/life/20260903_franchi-mega-coffee-fall-new-menu_cover.png)
+![메가MGC커피 가을시즌 신메뉴 출시 공식 이미지](/assets/images/life/20260903_franchi-mega-coffee-fall-new-menu_cover.webp)
 
 *이미지: 메가MGC커피 공식 이벤트 공식 이벤트 이미지 (Franchi 상세 페이지)*
 

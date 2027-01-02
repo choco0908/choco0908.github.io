@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/windows_search_black_screen/"
 ---
 `Win + S`를 눌렀을 때 검색창 테두리만 뜨고 내부가 검거나 비어 있으면, 단순 인덱싱 지연이 아니라 **Windows Search의 사용자 구성 또는 시스템 파일 문제**일 수 있습니다. 이 글은 가벼운 조치부터 DISM/SFC 검사, 마지막으로 Windows 11의 Search 패키지와 레지스트리를 재생성하는 공식 절차까지 순서대로 정리한 기록입니다. 제 PC에서는 마지막 초기화 뒤 재부팅으로 검색창이 정상 복구됐습니다.
 
-![검색 내용이 보이지 않는 검은 Windows 검색창](/assets/images/life/20260828_windows_search_black_screen.png)
+![검색 내용이 보이지 않는 검은 Windows 검색창](/assets/images/life/20260828_windows_search_black_screen.webp)
 *출처: 사용자 제공 캡처 / 캡션: 검색창 창은 열리지만 내부 콘텐츠가 검게 비어 있는 증상*
 
 ## 먼저 증상을 구분하기
@@ -169,7 +169,7 @@ Add-AppxPackage -Path "C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2
 
 재부팅 뒤 `Win + S`를 눌러 검색창에 추천 검색어, 최근 항목, 인기 앱이 나타나는지 확인합니다. 아래처럼 검색창 내부 콘텐츠가 보이고 입력할 수 있으면 복구된 상태입니다.
 
-![정상적으로 표시된 Windows 검색창](/assets/images/life/20260828_windows_search_restored.png)
+![정상적으로 표시된 Windows 검색창](/assets/images/life/20260828_windows_search_restored.webp)
 *출처: 사용자 제공 캡처 / 캡션: CBS 검색 구성 초기화와 재부팅 후 정상적으로 표시된 Windows 검색창*
 
 | 확인 항목 | 정상 상태 |

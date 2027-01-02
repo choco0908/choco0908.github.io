@@ -46,4 +46,4 @@ Nox.app       NoxAppPlayer  aapt          adb           conf          data      
 
 한번 로딩 된 후에는 재부팅시에 **sudo 없이** 앱을 실행시키니 잘 동작하였습니다.
 
-<img src='{{ "/assets/images/android/android_trouble_1.png" | absolute_url }}'>
+<img src='{{ "/assets/images/android/android_trouble_1.webp" | absolute_url }}'>

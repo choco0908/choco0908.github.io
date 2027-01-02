@@ -17,7 +17,7 @@ header:
   teaser: "/assets/images/life/20261102_frozen_meat_thawing_cover.png"
 ---
 
-![냉장실의 받침 용기에 담긴 밀봉 고기 봉지](/assets/images/life/20261102_frozen_meat_thawing_cover.png)
+![냉장실의 받침 용기에 담긴 밀봉 고기 봉지](/assets/images/life/20261102_frozen_meat_thawing_cover.webp)
 
 저녁에 쓸 냉동 생고기라면 냉장실에서 해동할 수 있도록 미리 준비하세요. 급할 때는 찬물이나 전자레인지로 해동할 수 있지만 이 두 방법은 해동 직후 조리할 때 선택해야 해요.
 
@@ -31,7 +31,7 @@ FoodSafety.gov는 육류·가금류·해산물의 해동 방법으로 냉장실�
 
 찬물 해동을 할 때도 고기는 물이 새지 않는 밀봉 봉지에 담아요.
 
-![찬물 그릇에 담긴 밀봉 고기 봉지](/assets/images/life/20261102_frozen_meat_thawing_check.png)
+![찬물 그릇에 담긴 밀봉 고기 봉지](/assets/images/life/20261102_frozen_meat_thawing_check.webp)
 
 **찬물이나 전자레인지로 해동했다면 바로 조리하세요.** FDA가 두 방법에 함께 붙이는 조건이에요. 해동만 먼저 해두고 조리는 나중으로 미루는 계획이라면 냉장실 해동부터 고려하세요.
 

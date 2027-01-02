@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261014_broccoli_freezing_cover.png"
 ---
 
-![손질한 브로콜리와 냉동용 봉투에 담은 브로콜리 조각](/assets/images/life/20261014_broccoli_freezing_cover.png)
+![손질한 브로콜리와 냉동용 봉투에 담은 브로콜리 조각](/assets/images/life/20261014_broccoli_freezing_cover.webp)
 
 냉동용 브로콜리는 데친 뒤 곧바로 식혀 포장하세요. 데치기는 맛과 색·식감을 떨어뜨리는 효소 작용을 멈추는 과정이에요.
 
@@ -50,7 +50,7 @@ header:
 
 식힌 꽃송이는 체에 건져 물기를 충분히 빼세요. 남은 물기는 냉동 품질에 영향을 줄 수 있어요.
 
-![찬물에서 식히는 데친 브로콜리와 물기를 뺄 체](/assets/images/life/20261014_broccoli_freezing_cooling.png)
+![찬물에서 식히는 데친 브로콜리와 물기를 뺄 체](/assets/images/life/20261014_broccoli_freezing_cooling.webp)
 
 ## 냉동용 봉투에 담고 바로 얼려요
 

@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261015_cutting_board_drying_cover.png"
 ---
 
-![싱크대 옆 건조대에 간격을 두고 세운 도마](/assets/images/life/20261015_cutting_board_drying_cover.png)
+![싱크대 옆 건조대에 간격을 두고 세운 도마](/assets/images/life/20261015_cutting_board_drying_cover.webp)
 
 씻은 도마에 물기가 남았다면 다른 도마와 포개 넣지 마세요. 물기를 닦은 뒤에도 완전히 말랐는지 확인하고 수납해요.
 
@@ -50,7 +50,7 @@ header:
 
 **깊은 홈 때문에 충분히 씻기 어렵거나 심하게 닳았다면 교체**하세요. 작은 칼자국 하나만으로 즉시 버리라는 뜻은 아니에요.
 
-![절단면에 깊은 칼자국이 남은 플라스틱 도마](/assets/images/life/20261015_cutting_board_drying_grooves.png)
+![절단면에 깊은 칼자국이 남은 플라스틱 도마](/assets/images/life/20261015_cutting_board_drying_grooves.webp)
 
 모든 도마에 같은 교체 개월 수를 정하기보다 실제 마모 상태를 살펴요. 겉보기 색이나 냄새만으로 안전하다고 판단하지는 마세요.
 

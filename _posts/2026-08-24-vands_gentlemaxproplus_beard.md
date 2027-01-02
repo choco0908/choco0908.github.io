@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/vands_gentlemaxproplus_beard/"
 ---
 2026년 8월 20일 밴스의원 잠실점에서 **젠틀맥스프로플러스 남성 하관 전체 1년 무제한 패키지**를 첫 결제하고 1회차 시술을 받았습니다. 이벤트 표기 가격은 59만 원이었지만 VAT 10%가 별도라 실제 결제액은 **649,000원**이었습니다. 안내받은 이용 기준은 4주 간격, 최대 13회입니다. 첫 시술 뒤 4일 차인 현재 큰 붉음이나 불편은 없고, 제모 효과를 판단하기에는 아직 이른 시점입니다.
 
-![젠틀맥스프로플러스 장비](/assets/images/life/20260824_vands_gentlemaxproplus_device.png)
+![젠틀맥스프로플러스 장비](/assets/images/life/20260824_vands_gentlemaxproplus_device.webp)
 *출처: [젠틀맥스프로플러스 공식 홈페이지](https://gentlemaxproplus.co.kr/find) / 캡션: 이번 시술에 사용한 젠틀맥스프로플러스 장비 이미지*
 
 ## 결제한 패키지와 실제 금액
@@ -44,10 +44,10 @@ canonical_url: "https://choco0908.github.io/life/vands_gentlemaxproplus_beard/"
 
 첫 시술을 포함해 13회를 채우려면 시술 사이의 간격은 12번입니다. 4주 간격으로 계산하면 48주라서 1년 이용 기간 안에 최대 13회가 가능한 구조입니다. 다만 실제 예약 가능일과 시술 가능 여부는 피부 상태 및 병원 안내에 따라 정해집니다.
 
-![밴스의원 남성 하관 전체 패키지 이벤트 안내](/assets/images/life/20260824_vands_event.png)
+![밴스의원 남성 하관 전체 패키지 이벤트 안내](/assets/images/life/20260824_vands_event.webp)
 *출처: 사용자 제공 이미지 / 캡션: 2026년 8월 결제 당시 확인한 밴스의원 남성 하관 전체 1년 이용권 이벤트 안내*
 
-![젠틀맥스 하관 전체 패키지 결제 내역](/assets/images/life/20260824_vands_payment_package.png)
+![젠틀맥스 하관 전체 패키지 결제 내역](/assets/images/life/20260824_vands_payment_package.webp)
 *출처: 사용자 제공 결제 알림 캡처 / 캡션: 잔액과 충전 내역을 제외하고 하관 전체 패키지 결제 항목만 표시한 이미지*
 
 ## 젠틀맥스프로플러스는 어떤 장비인가

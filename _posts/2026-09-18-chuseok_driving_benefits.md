@@ -27,7 +27,7 @@ canonical_url: "https://choco0908.github.io/life/travel/chuseok_driving_benefits
 
 여기에 유류세 인하도 11월 말까지 연장됐습니다. 다만 이 세 가지는 적용 범위가 서로 다릅니다. 모든 주유소에서 추석에 100원을 깎아주는 정책으로 이해하면 안 됩니다. 출발 전에 딱 필요한 내용만 구분해 봤습니다.
 
-![추석 연휴 고속도로를 달리는 차량과 휴게소를 담은 대표 이미지](/assets/images/life/20260918_chuseok_driving_benefits_01_ai_cover.png)
+![추석 연휴 고속도로를 달리는 차량과 휴게소를 담은 대표 이미지](/assets/images/life/20260918_chuseok_driving_benefits_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 한눈에 보는 추석 운전 혜택
@@ -51,7 +51,7 @@ canonical_url: "https://choco0908.github.io/life/travel/chuseok_driving_benefits
 - 평소 이용하던 하이패스나 일반 차로 이용 방식은 그대로 두고, 출발 직전 도로공사 교통정보에서 정체 구간을 확인하세요.
 - 통행료가 무료여도 연휴 교통량까지 줄어드는 것은 아닙니다. 특히 연휴가 짧아 이동 수요가 한꺼번에 몰릴 수 있습니다.
 
-![추석 연휴 고속도로 톨게이트를 통과하는 차량 이미지](/assets/images/life/20260918_chuseok_driving_benefits_03_ai_tollgate.png)
+![추석 연휴 고속도로 톨게이트를 통과하는 차량 이미지](/assets/images/life/20260918_chuseok_driving_benefits_03_ai_tollgate.webp)
 *이미지: AI 생성 본문 이미지*
 
 {% include adsense-inarticle.html %}
@@ -70,7 +70,7 @@ canonical_url: "https://choco0908.github.io/life/travel/chuseok_driving_benefits
 
 > 계산은 리터당 100원 인하 기준입니다. 실제 결제 전에는 해당 휴게소 주유소의 현장 표시 가격을 확인하세요.
 
-![고속도로 휴게소 주유소에서 차량에 주유하는 모습](/assets/images/life/20260918_chuseok_driving_benefits_02_ai_refueling.png)
+![고속도로 휴게소 주유소에서 차량에 주유하는 모습](/assets/images/life/20260918_chuseok_driving_benefits_02_ai_refueling.webp)
 *이미지: AI 생성 본문 이미지*
 
 ## 3. 유류세 인하와 추석 주유 할인은 다른 정책입니다

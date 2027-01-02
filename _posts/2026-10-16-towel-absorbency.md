@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261016_towel_absorbency_cover.png"
 ---
 
-![세탁대 위 흰색과 세이지색 수건, 무표기 세제 용기와 계량컵](/assets/images/life/20261016_towel_absorbency_cover.png)
+![세탁대 위 흰색과 세이지색 수건, 무표기 세제 용기와 계량컵](/assets/images/life/20261016_towel_absorbency_cover.webp)
 
 수건이 물을 잘 닦지 못한다면 섬유유연제를 더 넣지 마세요. 흡수성을 원할 때는 유연제를 피하고 세제 권장량과 과적 여부부터 확인해요.
 
@@ -46,6 +46,6 @@ header:
 
 수건은 세탁통에 **느슨하게 넣고 과적을 피하세요.** 기기별 적재 안내를 확인하고 억지로 눌러 채우지 않아요.
 
-![열린 전면 세탁기 안에 느슨하게 놓인 흰색과 세이지색 수건](/assets/images/life/20261016_towel_absorbency_load.png)
+![열린 전면 세탁기 안에 느슨하게 놓인 흰색과 세이지색 수건](/assets/images/life/20261016_towel_absorbency_load.webp)
 
 ※ 출처: Whirlpool·LG의 수건 세탁 및 섬유유연제 사용 안내.

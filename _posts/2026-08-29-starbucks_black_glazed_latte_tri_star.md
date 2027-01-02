@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/starbucks_black_glazed_latte_tr
 ---
 제가 매년 기다리는 음료 중 하나가 돌아왔습니다. 흔히 **블글라**라고 부르는 공식 메뉴명 **블랙 글레이즈드 라떼**입니다. 스타벅스 코리아의 이번 `Glaze Your Day` 프로모션에는 블글라를 포함해 네 가지 음료가 나왔고, 출시 직후인 지금은 일주일 한정 트리플 스타 적립 이벤트도 함께 진행됩니다.
 
-![글레이즈 유어 데이 프로모션 음료 4종](/assets/images/life/20260829_starbucks_glaze_your_day.png)
+![글레이즈 유어 데이 프로모션 음료 4종](/assets/images/life/20260829_starbucks_glaze_your_day.webp)
 *출처: 사용자 제공 스타벅스 코리아 프로모션 이미지 / 캡션: 블랙 글레이즈드 라떼, 호지 글레이즈드 티 라떼, 유자 V 피지오, 유자 말차 V 피지오*
 
 ## 올해 글레이즈 시즌, 무엇이 나왔나
@@ -46,7 +46,7 @@ canonical_url: "https://choco0908.github.io/life/starbucks_black_glazed_latte_tr
 
 이번 시즌을 바로 마셔야 할 이유는 적립 이벤트입니다. 제공받은 스타벅스 이벤트 이미지 기준으로 **2026년 8월 28일 금요일부터 9월 3일 목요일까지**, 행사 음료 주문 시 **최대 별 3개**를 적립하는 `TRI-STAR DASH`가 진행됩니다. 기간은 정확히 7일입니다.
 
-![트리플 스타 대시 이벤트 안내](/assets/images/life/20260829_starbucks_tri_star_dash.png)
+![트리플 스타 대시 이벤트 안내](/assets/images/life/20260829_starbucks_tri_star_dash.webp)
 *출처: 사용자 제공 스타벅스 코리아 이벤트 이미지 / 캡션: 2026년 8월 28일~9월 3일 행사 음료 최대 별 3개 적립 안내*
 
 | 확인 항목 | 내용 |

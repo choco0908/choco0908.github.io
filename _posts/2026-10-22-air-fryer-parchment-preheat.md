@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261022_air_fryer_parchment_cover.png"
 ---
 
-![빈 에어프라이어 바스켓 옆에 종이호일과 조리할 음식을 놓은 모습](/assets/images/life/20261022_air_fryer_parchment_cover.png)
+![빈 에어프라이어 바스켓 옆에 종이호일과 조리할 음식을 놓은 모습](/assets/images/life/20261022_air_fryer_parchment_cover.webp)
 
 에어프라이어를 예열할 때 종이호일만 미리 깔아 두지는 마세요. 음식에 눌리지 않은 종이가 바람에 들려 열선에 닿으면 타거나 화재로 이어질 수 있어요. 종이를 넣는 시점에 앞서, 사용하는 기기에서 종이호일을 허용하는지도 확인해야 해요.
 
@@ -42,7 +42,7 @@ Philips의 해당 지원 문서는 적용 모델에서 종이호일 사용을 �
 
 > 종이를 쓸 수 있는 제품에서도 가장자리가 들리거나 열선에 가까워지지 않게 평평하게 놓아야 해요. 음식이 종이를 충분히 눌러 움직이지 않도록 하고 음식 한 조각만 올리면 된다고 생각하지 마세요.
 
-![바스켓 안 종이호일 위에 감자 조각을 올려 가장자리가 들리지 않게 놓은 모습](/assets/images/life/20261022_air_fryer_parchment_check.png)
+![바스켓 안 종이호일 위에 감자 조각을 올려 가장자리가 들리지 않게 놓은 모습](/assets/images/life/20261022_air_fryer_parchment_check.webp)
 
 ## 바닥을 막는 크기와 표시 온도도 살펴봐요
 

@@ -24,7 +24,7 @@ canonical_url: "https://choco0908.github.io/life/mcdonalds_fries_holder_set/"
 ---
 "**감튀만 넣기엔 아까운 자리!**" 맥도날드가 차량 안에서 쓰는 감튀 홀더를 한정 구성으로 내놨습니다. 이 세트는 단순 굿즈 단품이 아니라 **빅맥 세트와 감튀 홀더 1개를 묶은 프로모션**입니다. 가격은 11,500원이지만, 구매할 수 있는 곳과 시간이 정해져 있어 출발 전에 조건부터 확인하는 편이 좋습니다.
 
-![맥도날드 감튀 홀더 세트와 맥드라이브 한정 판매 안내](/assets/images/life/20260829_mcdonalds_fries_holder_guide.png)
+![맥도날드 감튀 홀더 세트와 맥드라이브 한정 판매 안내](/assets/images/life/20260829_mcdonalds_fries_holder_guide.webp)
 *출처: [맥도날드 코리아 공식 Instagram 게시물](https://www.instagram.com/p/DchnFI4mm1U/) / 캡션: 빅맥 세트와 감튀 홀더를 맥드라이브에서 판매하는 프로모션 이미지*
 
 ## 한눈에 보는 감튀 홀더 세트
@@ -45,7 +45,7 @@ canonical_url: "https://choco0908.github.io/life/mcdonalds_fries_holder_set/"
 
 맥도날드 공식 게시물은 감자튀김뿐 아니라 선글라스, 차 키, 휴대폰처럼 차량 안에서 굴러다니기 쉬운 소지품을 보관하는 용도를 제안합니다. 컵홀더 주변 자리를 활용하는 작은 수납 홀더라는 점이 핵심입니다.
 
-![감튀 홀더 활용 예시](/assets/images/life/20260829_mcdonalds_fries_holder_use_case.png)
+![감튀 홀더 활용 예시](/assets/images/life/20260829_mcdonalds_fries_holder_use_case.webp)
 *출처: [맥도날드 코리아 공식 Instagram 게시물](https://www.instagram.com/p/DchnFI4mm1U/) / 캡션: 감자튀김 외 소지품 보관 용도를 보여주는 공식 이미지*
 
 차량마다 컵홀더 모양과 주변 공간이 다르므로, 내 차에서 고정되는 위치인지는 제품을 받은 뒤 확인해야 합니다. 공식 이미지 역시 실제 제품과 다를 수 있다고 안내합니다.

@@ -19,7 +19,8 @@
           <a class="home-feature" href="{{ related.url | relative_url }}" data-goatcounter-click="post-related-open" data-goatcounter-title="글 하단 관련 글 카드 클릭">
             <span class="home-feature__image">
               {% if related_image %}
-                <img src="{{ related_image | relative_url | escape }}" alt="" loading="lazy" decoding="async">
+                {% capture related_src %}{% include image-src.html path=related_image %}{% endcapture %}
+                <img src="{{ related_src | strip | relative_url | escape }}" alt="" loading="lazy" decoding="async">
               {% else %}
                 <i class="far fa-file-alt" aria-hidden="true"></i>
               {% endif %}

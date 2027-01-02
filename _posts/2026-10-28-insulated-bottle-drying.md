@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261028_insulated_bottle_drying_cover.png"
 ---
 
-![건조대에 본체와 뚜껑을 따로 놓은 보온병](/assets/images/life/20261028_insulated_bottle_drying_cover.png)
+![건조대에 본체와 뚜껑을 따로 놓은 보온병](/assets/images/life/20261028_insulated_bottle_drying_cover.webp)
 
 씻은 보온병은 물기가 남은 채 뚜껑을 닫지 않고 말려야 해요. 병 안쪽뿐 아니라 뚜껑과 분리 가능한 패킹까지 완전히 마른 뒤에 다시 조립하세요.
 
@@ -36,7 +36,7 @@ header:
 
 > 패킹이 뚜껑이나 마개와 일체형인 제품도 있어요. 이런 구조는 패킹을 억지로 떼지 말고 해당 모델의 세척법을 따르세요.
 
-![뚜껑 안쪽 홈 옆에 따로 놓인 보온병 패킹](/assets/images/life/20261028_insulated_bottle_drying_check.png)
+![뚜껑 안쪽 홈 옆에 따로 놓인 보온병 패킹](/assets/images/life/20261028_insulated_bottle_drying_check.webp)
 
 ## 헹군 부품은 조립하지 않고 말리기
 

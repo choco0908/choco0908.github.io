@@ -27,7 +27,7 @@ header:
   teaser: "/assets/images/life/20261109_hard_boiled_egg_storage_cover.png"
 ---
 
-![냉장고 안 밀폐 용기에 담긴 완숙 달걀](/assets/images/life/20261109_hard_boiled_egg_storage_cover.png)
+![냉장고 안 밀폐 용기에 담긴 완숙 달걀](/assets/images/life/20261109_hard_boiled_egg_storage_cover.webp)
 
 완숙 달걀을 미리 삶아 둘 때는 껍데기를 벗겼는지보다 조리한 날을 기억하는 게 중요해요. 미국 FDA는 껍데기가 있든 없든 냉장한 완숙 달걀을 조리 후 1주 안에 먹도록 안내합니다.
 
@@ -43,7 +43,7 @@ FDA의 보관 온도 기준은 40°F 이하예요. 섭씨로는 약 4.4°C이며
 
 ## 도시락에는 냉동 젤팩 함께 넣기
 
-![달걀 용기 옆에 냉동 젤팩을 넣은 보냉 가방](/assets/images/life/20261109_hard_boiled_egg_storage_coolbag.png)
+![달걀 용기 옆에 냉동 젤팩을 넣은 보냉 가방](/assets/images/life/20261109_hard_boiled_egg_storage_coolbag.webp)
 
 외출할 때는 충분한 얼음이나 냉동 젤팩을 넣은 보냉용기로 차갑게 유지하세요. FDA도 직장이나 학교에 가져가는 조리 달걀 도시락에 작은 냉동 젤팩을 함께 넣도록 안내합니다. 보냉백에 넣었다는 이유만으로 몇 시간 동안 안전하다고 단정할 수는 없어요.
 

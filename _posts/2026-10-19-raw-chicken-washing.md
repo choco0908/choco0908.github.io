@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261019_raw_chicken_washing_cover.png"
 ---
 
-![생닭 포장을 받침 용기에 두고 채소용 도구와 분리한 조리대](/assets/images/life/20261019_raw_chicken_washing_cover.png)
+![생닭 포장을 받침 용기에 두고 채소용 도구와 분리한 조리대](/assets/images/life/20261019_raw_chicken_washing_cover.webp)
 
 생닭을 요리하기 전, 흐르는 물에 한 번 씻어야 할지 망설이기 쉽죠. 미국 CDC와 영국 식품기준청(FSA)은 생닭을 씻지 않도록 안내합니다. 씻을 때 튄 물이 손과 조리대, 바로 먹는 음식에 유해균을 옮길 수 있기 때문이에요.
 
@@ -42,7 +42,7 @@ CDC는 생닭을 만지기 전후에 비누와 물로 손을 최소 20초 씻도
 
 생닭 준비가 끝나면 다음 재료를 다루기 전에 도마·칼·접시·작업대를 씻으세요. CDC 안내처럼 뜨거운 세제물로 씻되 도구의 내열·세척 지침도 함께 따릅니다.
 
-![익힌 닭가슴살의 가장 두꺼운 부분에 식품용 온도계를 꽂는 모습](/assets/images/life/20261019_raw_chicken_washing_thermometer.png)
+![익힌 닭가슴살의 가장 두꺼운 부분에 식품용 온도계를 꽂는 모습](/assets/images/life/20261019_raw_chicken_washing_thermometer.webp)
 
 ## 익힘 확인은 식품용 온도계로
 

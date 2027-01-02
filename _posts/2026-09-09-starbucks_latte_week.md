@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/starbucks/promotion/starbucks_l
 
 핵심은 단순합니다. **룰렛은 꽝이 없지만 50% 할인은 랜덤 당첨 혜택**입니다. 한 번 돌린 뒤 쿠폰함을 바로 열고, 당일 안에 대상 음료 한 잔을 주문해야 할인 쿠폰을 놓치지 않습니다.
 
-![스타벅스 라떼 위크 공식 대표 이미지](/assets/images/life/20260909_starbucks_latte_week_01_cover.png)
+![스타벅스 라떼 위크 공식 대표 이미지](/assets/images/life/20260909_starbucks_latte_week_01_cover.webp)
 
 ## 한눈에 보는 라떼 위크 일정과 대상
 
@@ -58,7 +58,7 @@ canonical_url: "https://choco0908.github.io/life/starbucks/promotion/starbucks_l
 
 쿠폰은 다음 날로 넘길 수 없습니다. 오전에 룰렛만 돌려두고 잊기 쉬운 구조라서, 출근길이나 점심 주문 직전에 참여하는 편이 가장 실용적입니다. 이벤트 참여 기회는 매일 새로 갱신되고 시스템 상황에 따라 오전 중 순차 반영될 수 있습니다.
 
-![라떼 위크 룰렛 참여와 쿠폰 사용 3단계](/assets/images/life/20260909_starbucks_latte_week_03_steps.png)
+![라떼 위크 룰렛 참여와 쿠폰 사용 3단계](/assets/images/life/20260909_starbucks_latte_week_03_steps.webp)
 
 {% include adsense-inarticle.html %}
 

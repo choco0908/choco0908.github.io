@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/dessert/promotion/krispykreme_s
 
 다만 같은 수요일이라도 대상이 다릅니다. 첫째 수요일은 **매장 방문 고객 누구나**, 셋째 수요일은 **롯데잇츠 회원만** 이용할 수 있습니다. 2026년 9월에는 첫째 수요일이 9월 2일, 셋째 수요일이 9월 16일입니다.
 
-![크리스피크림 달달한 수요일 글레이즈드 하프더즌 1+1 공식 이미지](/assets/images/life/20260910_krispykreme_sweet_wednesday_01_official.png)
+![크리스피크림 달달한 수요일 글레이즈드 하프더즌 1+1 공식 이미지](/assets/images/life/20260910_krispykreme_sweet_wednesday_01_official.webp)
 
 ## 달달한 수요일 일정: 첫째와 셋째의 차이
 

@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/welfare/pregnancy/maternal_newb
 
 경기도 공식 안내는 2026년 기준 신청 기간을 출산예정일 40일 전부터 출산일 후 30일까지로 안내합니다. 반면 중앙 안내에는 출산일 후 60일이라는 표기도 있어, 실제 마감은 반드시 **주소지 보건소 기준**으로 확인해야 합니다. 이 글은 경기도 거주 가정이 출산 전에 챙길 순서를 중심으로 정리했습니다.
 
-![산후 건강관리 서비스를 준비하는 출산 전 체크리스트](/assets/images/life/20260914_maternal_newborn_care_checklist_01_ai_cover.png)
+![산후 건강관리 서비스를 준비하는 출산 전 체크리스트](/assets/images/life/20260914_maternal_newborn_care_checklist_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 이 서비스가 해주는 일부터 확인하기

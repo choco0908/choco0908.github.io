@@ -28,7 +28,7 @@ canonical_url: "https://choco0908.github.io/life/travel/finance/korean_air_asian
 
 기존 아시아나 마일리지는 통합 뒤 **10년간 별도 계정으로 보유·사용**할 수 있습니다. 원하면 스카이패스로 전환할 수 있지만, 전환은 보유분 전체를 대상으로 하며 되돌릴 수 없습니다. 탑승 적립분과 카드·쇼핑 등 제휴 적립분의 전환 비율도 다릅니다.
 
-![대한항공과 아시아나 마일리지 계정 통합을 상징하는 여행 준비 이미지](/assets/images/life/20260916_korean_air_asiana_mileage_merger_01_ai_cover.png)
+![대한항공과 아시아나 마일리지 계정 통합을 상징하는 여행 준비 이미지](/assets/images/life/20260916_korean_air_asiana_mileage_merger_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 30초 핵심 요약
@@ -57,7 +57,7 @@ canonical_url: "https://choco0908.github.io/life/travel/finance/korean_air_asian
 | 한 번의 보너스에 합산 사용 | 불가 | 전환 후에만 기존 스카이패스와 합산 가능 |
 | 전환 뒤 | 별도 보유 종료 | 취소 불가, 기존 유효기간 유지 |
 
-![통합 후에도 분리 보유되는 두 종류의 마일리지를 상징하는 여행 지갑](/assets/images/life/20260916_korean_air_asiana_mileage_merger_02_ai_separate_balances.png)
+![통합 후에도 분리 보유되는 두 종류의 마일리지를 상징하는 여행 지갑](/assets/images/life/20260916_korean_air_asiana_mileage_merger_02_ai_separate_balances.webp)
 *이미지: AI 생성 본문 이미지*
 
 ## 전환 비율은 왜 1:1이 아닌가요?
@@ -108,7 +108,7 @@ canonical_url: "https://choco0908.github.io/life/travel/finance/korean_air_asian
 
 계정 연결은 잔액을 스카이패스로 전환하는 신청과 다릅니다. 연결했다고 해서 0.82 비율이 즉시 적용되거나 아시아나 잔액이 사라지는 것은 아닙니다.
 
-![마일리지 계정 연결과 전환 전 확인 항목을 상징하는 여행 계획 도구](/assets/images/life/20260916_korean_air_asiana_mileage_merger_03_ai_account_check.png)
+![마일리지 계정 연결과 전환 전 확인 항목을 상징하는 여행 계획 도구](/assets/images/life/20260916_korean_air_asiana_mileage_merger_03_ai_account_check.webp)
 *이미지: AI 생성 본문 이미지*
 
 ## 어떤 선택이 더 나을까요?

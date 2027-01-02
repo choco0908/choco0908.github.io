@@ -26,7 +26,7 @@ canonical_url: "https://choco0908.github.io/life/festival/seoul/oktoberfest_seou
 ---
 서울에서 열리는 독일 맥주 축제, `옥토버페스트 서울 2026`은 **9월 12일 금요일부터 9월 21일 월요일까지** 문화비축기지에서 열립니다. 뮌헨의 옥토버페스트 전통을 서울에서 풀어낸 한독 문화교류 축제로, 맥주만 마시는 자리가 아니라 뮤직 스테이지, 현장 이벤트, 축구 팬 부스까지 함께 구성된 행사입니다.
 
-![옥토버페스트 서울 2026 공식 포스터](/assets/images/life/20260913_oktoberfest_seoul_01_official_poster.png)
+![옥토버페스트 서울 2026 공식 포스터](/assets/images/life/20260913_oktoberfest_seoul_01_official_poster.webp)
 
 ## 행사 일정과 운영 시간
 
@@ -45,7 +45,7 @@ canonical_url: "https://choco0908.github.io/life/festival/seoul/oktoberfest_seou
 
 FC 바이에른 뮌헨 팬을 위한 부스와 행사 협업 굿즈도 준비됩니다. 맥주와 음악만 생각하고 갔다가 축구 관련 전시와 굿즈를 놓치기 쉬운 구성이라, 관심 있다면 현장 동선에 함께 넣어두면 좋겠습니다.
 
-![옥토버페스트 서울 2026 공식 스테이지 타임테이블](/assets/images/life/20260913_oktoberfest_seoul_02_official_timetable.png)
+![옥토버페스트 서울 2026 공식 스테이지 타임테이블](/assets/images/life/20260913_oktoberfest_seoul_02_official_timetable.webp)
 
 ## 문화비축기지 가는 법과 지도
 

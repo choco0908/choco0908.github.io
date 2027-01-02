@@ -23,7 +23,7 @@ canonical_url: "https://choco0908.github.io/life/baskin-robbins-20261001-제휴�
 ---
 배스킨라빈스의 `제휴혜택 L.POINT 적립&사용` 사용 기간은 2026-10-01 ~ 2026-10-31입니다. 이번 혜택은 L.POINT 100% 사용 및 결제 금액의 0.1% 적립입니다. 이번 주문이 조건에 맞는지부터 보면 됩니다.
 
-![배스킨라빈스 제휴혜택 L.POINT 적립&사용 대표 이미지](/assets/images/life/20261004_baskin-robbins-20261001-제휴혜택-l-point-적립-사용_cover.png)
+![배스킨라빈스 제휴혜택 L.POINT 적립&사용 대표 이미지](/assets/images/life/20261004_baskin-robbins-20261001-제휴혜택-l-point-적립-사용_cover.webp)
 
 *이미지: 배스킨라빈스 공식 이벤트 이미지*
 

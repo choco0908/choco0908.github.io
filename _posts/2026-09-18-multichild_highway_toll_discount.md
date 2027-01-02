@@ -27,7 +27,7 @@ canonical_url: "https://choco0908.github.io/life/travel/multichild_highway_toll_
 
 그런데 자녀 수만 맞는다고 결제 순간 자동으로 빠지지는 않습니다. 한국도로공사 운영 고속도로인지, 차량과 하이패스카드를 미리 등록했는지, 실제로 부모가 함께 탑승했는지까지 확인합니다. 가족 나들이 전에 이 글의 다섯 가지 조건부터 보면 됩니다.
 
-![가을 고속도로를 달리는 가족 SUV 대표 이미지](/assets/images/life/20260918_multichild_highway_toll_discount_01_ai_cover.png)
+![가을 고속도로를 달리는 가족 SUV 대표 이미지](/assets/images/life/20260918_multichild_highway_toll_discount_01_ai_cover.webp)
 *이미지: AI 생성 대표 이미지*
 
 ## 먼저 보는 핵심 조건
@@ -66,7 +66,7 @@ canonical_url: "https://choco0908.github.io/life/travel/multichild_highway_toll_
 
 차량을 바꾸었거나 하이패스카드를 새로 발급받았다면, 기존 등록 정보가 맞는지도 다시 보는 편이 좋습니다. 할인은 가족관계만이 아니라 등록 차량과 결제수단을 함께 확인하는 방식입니다.
 
-![가족 차량 여행 전 스마트폰과 차량 정보를 확인하는 이미지](/assets/images/life/20260918_multichild_highway_toll_discount_02_ai_registration.png)
+![가족 차량 여행 전 스마트폰과 차량 정보를 확인하는 이미지](/assets/images/life/20260918_multichild_highway_toll_discount_02_ai_registration.webp)
 *이미지: AI 생성 본문 이미지*
 
 ## 3. 신청은 어디서 하나요?
@@ -97,7 +97,7 @@ canonical_url: "https://choco0908.github.io/life/travel/multichild_highway_toll_
 
 출구 영업소를 지날 때 사전등록한 휴대전화번호 위치를 조회해 부 또는 모의 탑승 여부를 확인합니다. 아이들만 타거나 조부모·보호자만 운전하는 상황은 할인 적용이 안 될 수 있습니다.
 
-![전자통행료 차로를 이용하는 가족 SUV 이미지](/assets/images/life/20260918_multichild_highway_toll_discount_03_ai_hipass.png)
+![전자통행료 차로를 이용하는 가족 SUV 이미지](/assets/images/life/20260918_multichild_highway_toll_discount_03_ai_hipass.webp)
 *이미지: AI 생성 본문 이미지*
 
 ## 주말 나들이 전 30초 체크리스트

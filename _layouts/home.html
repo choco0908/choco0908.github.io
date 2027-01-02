@@ -73,7 +73,8 @@ layout: default
                   <a class="home-feature" href="{{ featured_post.url | relative_url }}" data-goatcounter-click="home-feature-open" data-goatcounter-title="홈 추천 글 카드 클릭">
                     <span class="home-feature__image{% if feature.image_fit == 'contain' %} home-feature__image--contain{% endif %}">
                       {% if feature_image %}
-                        <img src="{{ feature_image | relative_url | escape }}" alt="" decoding="async">
+                        {% capture feature_src %}{% include image-src.html path=feature_image %}{% endcapture %}
+                        <img src="{{ feature_src | strip | relative_url | escape }}" alt="" decoding="async">
                       {% else %}
                         <i class="far fa-file-alt" aria-hidden="true"></i>
                       {% endif %}
@@ -107,7 +108,8 @@ layout: default
             <a href="{% if post.link %}{{ post.link | escape }}{% else %}{{ post.url | relative_url }}{% endif %}" {% if paginator.page == nil or paginator.page == 1 %}data-goatcounter-click="home-recent-open" data-goatcounter-title="홈 최신 글 클릭"{% endif %}>
               {% assign recent_image = post.header.teaser | default: post.header.image %}
               {% if recent_image %}
-                <img class="home-recent__thumb" src="{{ recent_image | relative_url | escape }}" alt="" width="104" height="72" decoding="async" loading="lazy">
+                {% capture recent_src %}{% include image-src.html path=recent_image %}{% endcapture %}
+                <img class="home-recent__thumb" src="{{ recent_src | strip | relative_url | escape }}" alt="" width="104" height="72" decoding="async" loading="lazy">
               {% endif %}
               <span class="home-recent__body">
                 <span class="home-recent__meta">

@@ -16,7 +16,7 @@ tags:
 header:
   teaser: "/assets/images/life/20261106_bleach_vinegar_cover.png"
 ---
-![서로 떨어져 놓인 닫힌 표백제 용기와 식초병](/assets/images/life/20261106_bleach_vinegar_cover.png)
+![서로 떨어져 놓인 닫힌 표백제 용기와 식초병](/assets/images/life/20261106_bleach_vinegar_cover.webp)
 
 락스에 식초를 더해 청소하려 했다면 함께 섞어 쓰지 마세요. 가정용 염소계 표백제는 식초 같은 산과 만나면 독성 가스가 생길 위험이 있어요.
 
@@ -32,7 +32,7 @@ header:
 
 실내에서 사용할 때는 환기하고 표시에서 안내하는 보호장구를 갖춰요. 서로 다른 제품의 사용법을 한데 합치거나 다른 제품에 적힌 희석량을 그대로 옮겨 쓰지 마세요.
 
-![장갑 낀 손으로 닫힌 세정제 용기의 표시를 확인하는 모습](/assets/images/life/20261106_bleach_vinegar_storage.png)
+![장갑 낀 손으로 닫힌 세정제 용기의 표시를 확인하는 모습](/assets/images/life/20261106_bleach_vinegar_storage.webp)
 
 ### 남은 제품은 원래 용기에 보관하기
 

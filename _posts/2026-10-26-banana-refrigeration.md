@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261026_banana_refrigeration_cover.png"
 ---
 
-![초록빛 끝이 남은 바나나를 접시에 놓은 모습](/assets/images/life/20261026_banana_refrigeration_cover.png)
+![초록빛 끝이 남은 바나나를 접시에 놓은 모습](/assets/images/life/20261026_banana_refrigeration_cover.webp)
 
 바나나를 사 오면 바로 냉장고에 넣어도 될지 망설여져요. 보관할 곳을 고르기 전에, 지금 먹기 좋게 익었는지부터 살펴보세요. 덜 익은 바나나와 이미 익은 바나나는 보관 방법이 달라요.
 
@@ -42,7 +42,7 @@ header:
 
 > 냉장한 바나나의 보관기간을 모든 경우에 똑같이 적용할 수는 없어요.
 
-![갈색 껍질을 일부 벗겨 크림색 과육이 보이는 바나나](/assets/images/life/20261026_banana_refrigeration_check.png)
+![갈색 껍질을 일부 벗겨 크림색 과육이 보이는 바나나](/assets/images/life/20261026_banana_refrigeration_check.webp)
 
 ## 냉장 뒤에는 껍질과 과육을 구분해서 보기
 

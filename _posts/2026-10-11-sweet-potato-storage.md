@@ -29,7 +29,7 @@ header:
   teaser: "/assets/images/life/2026-10-11-sweet-potato-cover.png"
 ---
 
-![생고구마와 통풍 상자를 그린 보관 설명 삽화](/assets/images/life/2026-10-11-sweet-potato-cover.png)
+![생고구마와 통풍 상자를 그린 보관 설명 삽화](/assets/images/life/2026-10-11-sweet-potato-cover.webp)
 
 생고구마 보관 장소를 설명하는 AI 생성 삽화.
 
@@ -63,7 +63,7 @@ header:
 
 물기를 말리는 과정은 보관 전에 씻으라는 뜻이 아니에요.
 
-![두세 개씩 종이로 감싼 고구마와 옆면 통풍 구멍이 있는 상자](/assets/images/life/2026-10-11-sweet-potato-packing.png)
+![두세 개씩 종이로 감싼 고구마와 옆면 통풍 구멍이 있는 상자](/assets/images/life/2026-10-11-sweet-potato-packing.webp)
 
 종이 포장과 통풍 상자를 설명하는 AI 생성 삽화.
 

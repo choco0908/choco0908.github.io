@@ -26,7 +26,7 @@ header:
   teaser: "/assets/images/life/20261023_cooked_rice_cooling_cover.png"
 ---
 
-![남은 밥을 얕은 용기 여러 개에 소량씩 나눈 모습](/assets/images/life/20261023_cooked_rice_cooling_cover.png)
+![남은 밥을 얕은 용기 여러 개에 소량씩 나눈 모습](/assets/images/life/20261023_cooked_rice_cooling_cover.webp)
 
 식사 뒤 남은 밥을 보관하려면, 보온을 끈 밥솥 안에서 완전히 식을 때까지 기다리지 마세요. 남길 밥은 작은 분량으로 나누어 빨리 식힌 뒤 냉장하는 쪽으로 준비해요.
 
@@ -44,7 +44,7 @@ header:
 
 이미 실온에 오래 둔 밥을 냉장한다고 보관 시간이 새로 시작되는 것은 아니에요. 조리 직후부터 어떻게 식히고 보관했는지를 함께 봐야 해요.
 
-![소량씩 나눈 밥을 뚜껑 있는 용기에 담아 냉장고 선반에 둔 모습](/assets/images/life/20261023_cooked_rice_cooling_check.png)
+![소량씩 나눈 밥을 뚜껑 있는 용기에 담아 냉장고 선반에 둔 모습](/assets/images/life/20261023_cooked_rice_cooling_check.webp)
 
 ## 다시 데울 때는 속까지 뜨겁게
 

@@ -27,7 +27,7 @@ header:
   teaser: "/assets/images/life/20261119_potato_light_storage_cover.png"
 ---
 
-![그늘진 보관칸의 종이봉투에 담긴 감자](/assets/images/life/20261119_potato_light_storage_cover.png)
+![그늘진 보관칸의 종이봉투에 담긴 감자](/assets/images/life/20261119_potato_light_storage_cover.webp)
 
 감자를 투명 봉지째 밝은 주방에 두었다면 보관 자리를 옮겨 주세요. 껍질을 벗기지 않은 생감자는 서늘하고 어둡고 건조한 곳에 두는 게 좋아요. 햇빛뿐 아니라 실내 조명도 피해야 해요.
 
@@ -39,7 +39,7 @@ header:
 
 ## 꺼낼 때 껍질과 싹 확인하기
 
-![손으로 감자를 들어 껍질 상태를 살피는 모습](/assets/images/life/20261119_potato_light_storage_check.png)
+![손으로 감자를 들어 껍질 상태를 살피는 모습](/assets/images/life/20261119_potato_light_storage_check.webp)
 
 녹색 부위나 싹, 손상되거나 썩은 부위는 먹지 마세요. 녹변이나 손상이 두드러지거나 싹이 심하게 났다면 감자 전체를 버리세요. 일부만 도려내면 언제나 안전하다고 볼 수는 없어요.
 
